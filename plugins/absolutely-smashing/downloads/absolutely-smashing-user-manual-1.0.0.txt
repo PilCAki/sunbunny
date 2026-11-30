@@ -1,0 +1,167 @@
+SUNBUNNY ABSOLUTELY SMASHING
+User Manual for macOS 1.0.0
+
+Absolutely Smashing is a hard clipper with input and output EQ, automatic
+gain, LUFS Boost, and level meters. This macOS release is VST3 only. It does
+not include Audio Units or AAX.
+
+The editor title is ABSOLUTELY SMASHING. Its subtitle reads LUFS & RMS-Maxxing
+Extreme Clipper. The editor footer shows v1.0. The signed Mac package version
+is 1.0.0.
+
+INSTALL
+
+1. Quit your DAW.
+2. If a preview copy is installed in your user VST3 folder, open Finder and
+   choose Go > Go to Folder. Enter ~/Library/Audio/Plug-Ins/VST3/. Move only
+   Sunbunny Absolutely Smashing.vst3 out of that scan folder. Keep the backup
+   elsewhere so the DAW cannot load two copies.
+3. Extract absolutely-smashing-1.0.0.zip and open
+   absolutely-smashing-1.0.0.pkg. Follow the macOS Installer prompts. The
+   system-wide install may ask for an administrator password.
+4. Open your DAW and rescan VST3 plug-ins. In REAPER, use Options >
+   Preferences > Plug-ins > VST > Re-scan.
+
+The installer places the plug-in here
+
+/Library/Audio/Plug-Ins/VST3/Sunbunny Absolutely Smashing.vst3
+
+The package is Developer ID signed, notarized, and stapled. The expected
+customer ZIP SHA-256 is
+
+a70d5722738a0ef4662fa7ac3b92a8c65bfc1fabf8f63aa76a042ae7b628ea23
+
+If macOS blocks the installer, stop and download a fresh copy from the
+official Gumroad product listing at
+https://sunbunnyplugins.gumroad.com/l/absolutelysmashing
+Compare its SHA-256 with the value above. If the alert continues, contact
+support and include the exact alert text. Do not remove quarantine or bypass
+Gatekeeper.
+
+UNINSTALL
+
+Quit your DAW. In Finder, choose Go > Go to Folder and open
+/Library/Audio/Plug-Ins/VST3/. Move only
+Sunbunny Absolutely Smashing.vst3 to the Trash. Reopen the DAW and rescan.
+
+To remove this installer's receipt as well, open Terminal and run
+
+sudo pkgutil --forget com.sunbunny.absolutelysmashing.mac
+
+This optional command removes the installer receipt. It does not remove other
+plug-ins. The package installs dependency and font notices under
+/Library/Application Support/Sunbunny/absolutely-smashing/.
+
+CONTROLS
+
+The editor groups controls under INPUT and OUTPUT. The host automation names
+below distinguish the two EQ sections. Frequencies are in hertz. EQ gains and
+Output are in decibels. Values after each control are the source-declared
+range and default. The exact-package Mac test exercised Output, not every
+control at its range limits.
+
+INPUT EQ
+
+Lo Gain, host name Pre Lo Gain. -18 to +18 dB. Default 0 dB.
+Lo Freq, host name Pre Lo Freq. 20 to 2,000 Hz. Default 200 Hz.
+Hi Gain, host name Pre Hi Gain. -18 to +18 dB. Default 0 dB.
+Hi Freq, host name Pre Hi Freq. 1,000 to 20,000 Hz. Default 4,000 Hz.
+
+These shelves shape the signal before clipping. Their Q is fixed at 0.707.
+There is no input gain or Q control.
+
+OVERSAMPLE
+
+Choices are 1x - Max RMS, 2x, 4x, and 8x - Smooth. The source default is
+8x - Smooth. The built-in usage guide describes 1x as the loudest and harshest
+choice, with higher rates sounding smoother and producing slightly less RMS.
+
+OUTPUT EQ
+
+Lo Gain, host name Out Lo Gain. -12 to +12 dB. Default 0 dB.
+Lo Freq, host name Out Lo Freq. 20 to 2,000 Hz. Default 200 Hz.
+Hi Gain, host name Out Hi Gain. -12 to +12 dB. Default 0 dB.
+Hi Freq, host name Out Hi Freq. 1,000 to 20,000 Hz. Default 4,000 Hz.
+
+These shelves shape the clipped signal. Their Q is fixed at 0.707. There are
+no compensation EQ controls in this version.
+
+LUFS Bst is the editor label for the host parameter LUFS Boost. Range is
+-100% to +100%. Default is 0%. The scale blends from inverse K-weighting at
+-100%, through flat at 0%, toward K-weighting at +100%. This is not a LUFS
+target control.
+
+Auto-Gain is on by default in the source. It enables automatic true-peak normalization
+before the Output trim. Turn it off to hear the processed level without that
+normalization. The Output knob is the final trim. Range is -60 to +6 dB.
+Source default is -36 dB.
+
+METERS
+
+Rail estimates how densely samples gather near the signal's recent peak after
+Auto-Gain. It is a density indication, not a clip counter or loudness target.
+RMS is shown in dBFS. LUFS is short-term loudness with a 3-second window.
+Those three analysis readings are measured before the Output trim. Out shows
+the post-trim output level. PEAK and TRUE PK show peak readings in dBFS. The
+True Peak value is an interpolated estimate.
+
+SUGGESTED STARTING SETTINGS
+
+These are suggestions derived from the source-declared defaults and signal
+flow. They are not factory presets and have not been auditioned or measured
+as presets. Start quietly, adjust Output gradually, and monitor the result in
+your DAW.
+
+Neutral baseline
+Use 8x - Smooth, set all EQ gains to 0 dB, leave the EQ frequencies at
+200 Hz and 4,000 Hz, enable Auto-Gain, set LUFS Boost to 0%, and begin with
+Output at -36 dB. Raise Output only as needed for your session.
+
+More low-band weight
+Set Pre Lo Gain to +2 dB at 200 Hz and Out Lo Gain to +1 dB at 200 Hz. Keep
+the high-band gains at 0 dB. Leave LUFS Boost at 0% and Auto-Gain on.
+
+Softer highs into the clipper
+Set Pre Hi Gain to -2 dB at 4,000 Hz and Out Hi Gain to +1 dB at 4,000 Hz.
+Keep the low-band gains at 0 dB. Leave LUFS Boost at 0% and Auto-Gain on.
+
+TESTED SCOPE AND LIMITS
+
+The exact signed package was exercised in REAPER 7.86 on Apple Silicon macOS
+26.7.2, build 25G332. The stereo 48 kHz checks covered plug-in discovery,
+editor opening, live playback, offline rendering, and project reopen with
+Output automation. The package reports 4 samples of latency. Host compensation
+for that latency was not measured.
+
+The package contains arm64 and x86_64 code. Its declared deployment targets
+are macOS 11 for arm64 and macOS 10.15 for x86_64. The Intel slice passed
+architecture and signature verification, but Intel playback in a DAW was not
+tested. The runtime check used stereo audio. The source supports mono-to-mono
+and stereo-to-stereo layouts, but mono runtime behavior was not tested. Other
+macOS versions and other DAWs have not been qualified. Migration of projects
+from older public builds has not been checked. There are no factory preset
+files.
+
+Absolutely Smashing does not set or guarantee a +3 LUFS result. Loudness and
+true peak depend on the source, settings, and final output level. Check the
+finished render with your DAW's loudness and true-peak meters.
+
+LICENSE, PRIVACY, AND SUPPORT
+
+The freeware license and its warranty terms are published at
+https://pilcaki.github.io/sunbunny/plugins/absolutely-smashing/docs/license.html
+
+The plug-in does not collect or send user data and does not make network
+connections. The installed privacy notice is available at
+https://pilcaki.github.io/sunbunny/plugins/absolutely-smashing/docs/privacy.html
+
+For questions, use Feedback & Support at
+https://github.com/PilCAki/sunbunny/discussions
+
+To report a bug, open an issue at
+https://github.com/PilCAki/sunbunny/issues
+
+Include plug-in version 1.0.0, macOS version and chip, DAW and version, the
+steps you took, the exact result or alert, and a screenshot or relevant log
+when useful. If you cannot access the support pages, reply to your Gumroad
+purchase receipt.

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sunbunny Panoramatone — Analog-style pitch vibrato that adds lush vintage shimmer and organic movement to any sound.</title>
-  <meta name="description" content="Free VST3 stereo vibrato plugin for Windows, macOS, and Linux. Warm, lush, and effortlessly weird.">
+  <meta name="description" content="Free stereo vibrato VST3 for Windows, macOS, and Linux. The signed and notarized macOS 1.0.0 package was tested on Apple Silicon with macOS 26.7.2 and REAPER 7.86.">
   <link rel="icon" href="../../assets/headshot.png" type="image/png">
   <link rel="stylesheet" href="../../style.css?v=3b3da6b77b98">
   <script>
@@ -44,17 +44,17 @@
         <p class="hero-tagline" id="plugin-tagline">Analog-style pitch vibrato that adds lush vintage shimmer and organic movement to any sound.</p>
 
         <div class="hero-buttons" id="download-buttons">
-          <a href="https://github.com/PilCAki/sunbunny/releases" class="btn btn-primary" id="dl-windows" data-track-download="true" data-download-platform="windows" data-download-source="hero">
-            <span class="btn-icon">&oplus;</span> Download &middot; Windows VST3
+          <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" class="btn btn-primary" id="dl-windows">
+            <span class="btn-icon">&oplus;</span> Windows VST3 &middot; v0.2.0-dev-6
           </a>
-          <a href="https://github.com/PilCAki/sunbunny/releases" class="btn btn-primary" id="dl-macos" data-track-download="true" data-download-platform="macos" data-download-source="hero">
-            <span class="btn-icon">&#8984;</span> Download &middot; macOS VST3
+          <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" class="btn btn-primary" id="dl-macos">
+            <span class="btn-icon">&#8984;</span> macOS VST3 &middot; 1.0.0
           </a>
-          <a href="https://github.com/PilCAki/sunbunny/releases" class="btn btn-primary" id="dl-linux" data-track-download="true" data-download-platform="linux" data-download-source="hero">
-            <span class="btn-icon">&#128039;</span> Download &middot; Linux VST3
+          <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" class="btn btn-primary" id="dl-linux">
+            <span class="btn-icon">&#128039;</span> Linux VST3 &middot; v0.2.0-dev-6
           </a>
         </div>
-        <p class="hero-version" id="hero-version">Latest: v &mdash; </p>
+        <p class="hero-version" id="hero-version">macOS 1.0.0 &middot; Windows/Linux v0.2.0-dev-6</p>
 
         <div class="hero-secondary">
           <a href="docs/changelog.html">Release notes</a>
@@ -62,6 +62,8 @@
           <a href="docs/install.html">Installation</a>
           <span class="dot">&middot;</span>
           <a href="docs/troubleshooting.html">Troubleshooting</a>
+          <span class="dot">&middot;</span>
+          <a href="docs/panoramatone-user-manual.txt">macOS User Manual</a>
           <span class="dot">&middot;</span>
           <a href="https://github.com/PilCAki/sunbunny/discussions" id="link-discussions">Feedback / Requests</a>
           <span class="dot">&middot;</span>
@@ -93,10 +95,9 @@
       <ul class="feature-list">
                 <li><strong>True stereo vibrato</strong> — smooth pitch modulation with adjustable depth and rate.</li>
         <li><strong>Warm analog character</strong> — subtle saturation and rich analog-style pitch shifting.</li>
-        <li><strong>Lightweight</strong> — near-zero CPU on all platforms.</li>
-        <li><strong>VST3 format</strong> — works in every major DAW (Ableton, FL Studio, Reaper, Bitwig, Logic via wrapper, etc.).</li>
-        <li><strong>Windows, macOS, Linux</strong> — support across operating systems.</li>
-        <li><strong>Free</strong> — no sign-up, no activation, no telemetry.</li>
+        <li><strong>VST3 effect</strong> — stereo pitch vibrato for audio tracks and buses.</li>
+        <li><strong>Platform packages</strong> — macOS 1.0.0; Windows and Linux downloads retain the v0.2.0-dev-6 package label.</li>
+        <li><strong>Free</strong> — the download page is on Gumroad.</li>
       </ul>
     </div>
   </section>
@@ -109,22 +110,22 @@
         <div class="sysreq-card">
           <h3>&oplus; Windows</h3>
           <ul>
-            <li>Windows 10 or later (64-bit)</li>
-            <li>Any VST3-compatible host</li>
+            <li>Windows VST3 package labeled v0.2.0-dev-6</li>
+            <li>The package reports plug-in version 1.0.0; broader host and OS compatibility is not verified here.</li>
           </ul>
         </div>
         <div class="sysreq-card">
           <h3>&#8984; macOS</h3>
           <ul>
-            <li>macOS 11 Big Sur or later (Intel &amp; Apple Silicon)</li>
-            <li>Any VST3-compatible host</li>
+            <li>VST3 package includes arm64 and x86_64 slices.</li>
+            <li>Tested on Apple Silicon with macOS 26.7.2 and REAPER 7.86. Intel host playback is unverified.</li>
           </ul>
         </div>
         <div class="sysreq-card">
           <h3>&#128039; Linux</h3>
           <ul>
-            <li>Ubuntu 20.04+ / Fedora 34+ or equivalent (x86_64)</li>
-            <li>Any VST3-compatible host (Bitwig, Reaper, Ardour, etc.)</li>
+            <li>Linux VST3 package labeled v0.2.0-dev-6</li>
+            <li>The package reports plug-in version 1.0.0; broader host and OS compatibility is not verified here.</li>
           </ul>
         </div>
       </div>
@@ -135,21 +136,38 @@
   <section class="downloads" id="downloads">
     <div class="container">
       <h2>Downloads</h2>
-      <p>Grab the latest release for your platform.</p>
+      <p>Choose the platform package on the official Panoramatone Gumroad page. Panoramatone remains free.</p>
 
       <div class="download-cards" id="download-cards">
-        <p>No releases yet. Check back soon or visit <a href="https://github.com/PilCAki/sunbunny/releases">GitHub Releases</a>.</p>
+        <div class="dl-card">
+          <h3>&#8984; macOS VST3 &middot; 1.0.0</h3>
+          <p><code>panoramatone-1.0.0.zip</code> contains a Developer ID-signed, Apple-notarized PKG. Apple Silicon testing: macOS 26.7.2 with REAPER 7.86. The Intel slice is present and inspected; Intel host playback is unverified.</p>
+          <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Open Gumroad download</a>
+        </div>
+        <div class="dl-card">
+          <h3>&oplus; Windows VST3 &middot; v0.2.0-dev-6</h3>
+          <p>Legacy non-Mac package label. The VST3 reports plug-in version 1.0.0.</p>
+          <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Open Gumroad download</a>
+        </div>
+        <div class="dl-card">
+          <h3>&#128039; Linux VST3 &middot; v0.2.0-dev-6</h3>
+          <p>Legacy non-Mac package label. The VST3 reports plug-in version 1.0.0.</p>
+          <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Open Gumroad download</a>
+        </div>
       </div>
 
             <div class="checksum-block">
         <h3>Verify Your Download</h3>
-        <p>Compare the SHA-256 checksum of the zip you downloaded against
+        <p>Compare the SHA-256 checksum of your downloaded ZIP against
            <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
-        <pre><code># macOS / Linux
-shasum -a 256 Panoramatone_*.zip
+        <pre><code># macOS
+shasum -a 256 panoramatone-1.0.0.zip
+
+# Linux
+sha256sum Panoramatone_Linux_VST3_v0.2.0-dev-6.zip
 
 # Windows (PowerShell)
-Get-FileHash .\Panoramatone_*.zip -Algorithm SHA256</code></pre>
+Get-FileHash .\Panoramatone_Windows_VST3_v0.2.0-dev-6.zip -Algorithm SHA256</code></pre>
       </div>
     </div>
   </section>
@@ -157,34 +175,24 @@ Get-FileHash .\Panoramatone_*.zip -Algorithm SHA256</code></pre>
   <!-- ══════════════════════════ TRUST & SAFETY ══════════════════════════════ -->
     <section class="trust">
     <div class="container">
-      <h2>Trust &amp; Safety</h2>
-      <p>This plugin is an independent freeware project. The builds are currently
-         <strong>unsigned and unnotarized</strong>, which means your OS may show a
-         warning the first time you open it.</p>
+      <h2>Package &amp; Safety</h2>
+      <p>The macOS 1.0.0 package is signed with Developer ID and notarized by Apple. Open its PKG in macOS Installer normally. The Windows and Linux downloads are separate legacy ZIP packages.</p>
       <div class="trust-grid">
         <div class="trust-card">
-          <h3>&oplus; Windows SmartScreen</h3>
-          <p>If Windows shows a &ldquo;Windows protected your PC&rdquo; dialog:</p>
-          <ol><li>Click <strong>More info</strong></li>
-          <li>Click <strong>Run anyway</strong></li></ol>
-          <p>Distributing as a <code>.zip</code> (not an installer) greatly reduces
-             the chance of SmartScreen triggering.</p>
+          <h3>&#8984; macOS Installer</h3>
+          <p>If Installer reports a verification problem, download a fresh copy from the official Gumroad page. If it persists, stop and contact support with the exact message.</p>
         </div>
         <div class="trust-card">
-          <h3>&#8984; macOS Gatekeeper</h3>
-          <p>If macOS says the file &ldquo;can&rsquo;t be opened because it is from an
-             unidentified developer&rdquo;:</p>
-          <ol><li>Open <strong>System Settings &rarr; Privacy &amp; Security</strong></li>
-          <li>Scroll down and click <strong>Open Anyway</strong></li></ol>
+          <h3>&#128218; Installation help</h3>
+          <p><a href="docs/install.html">Read installation steps</a> or <a href="docs/troubleshooting.html">troubleshooting</a>.</p>
         </div>
         <div class="trust-card">
           <h3>&#128274; Verify checksums</h3>
-          <p>Every release includes a <code>SHA256SUMS.txt</code> file.</p>
+          <p>Compare each current ZIP with the published SHA-256 list.</p>
           <p><a href="downloads/SHA256SUMS.txt">View checksums &rarr;</a></p>
         </div>
       </div>
-      <p class="trust-note">Unsigned/unnotarized because this is an early freeware
-         experiment. Code signing and notarization will be added if demand warrants it.</p>
+      <p class="trust-note">The Mac test scope is Apple Silicon, macOS 26.7.2, and REAPER 7.86. The included Intel slice was inspected but not tested in an Intel host.</p>
     </div>
   </section>
 
@@ -218,13 +226,12 @@ Get-FileHash .\Panoramatone_*.zip -Algorithm SHA256</code></pre>
     window.PLUGIN_CONFIG = {
       name:         "Sunbunny Panoramatone",
       slug:         "panoramatone",
-      latestVersion: "",
+      latestVersion: "1.0.0",
       owner:        "PilCAki",
       repo:         "sunbunny",
-      downloadType: "standard",
-      gumroadUrl:   "",
-      releasesUrl:  "https://api.github.com/repos/PilCAki/sunbunny/releases",
-      releasesPage: "https://github.com/PilCAki/sunbunny/releases",
+      downloadType: "gumroad",
+      gumroadUrl:   "https://sunbunnyplugins.gumroad.com/l/panoramatone",
+      releasesPage: "https://sunbunnyplugins.gumroad.com/l/panoramatone",
       discussions:  "https://github.com/PilCAki/sunbunny/discussions",
       issuesUrl:    "https://github.com/PilCAki/sunbunny/issues"
     };

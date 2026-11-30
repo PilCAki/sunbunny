@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tentacles Full macOS VST3 user manual for version 1.0.0.">
+  <title>User Manual — Sunbunny Tentacles Full</title>
+  <link rel="icon" href="../../../assets/headshot.png" type="image/png">
+  <link rel="stylesheet" href="../../../style.css?v=3b3da6b77b98">
+  <script>
+    window.SITE_CONFIG = {
+      companyName: "Sunbunny",
+      metaPixelId: "239977424398387",
+      privacyUrl: "../../../privacy.html",
+      pageType: "plugin-doc"
+    };
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../../index.html" class="logo-link">
+        <img src="../../../assets/headshot.png" alt="" class="logo-img">
+        <img src="../../../assets/logo.png" alt="Sunbunny" class="logo-wordmark">
+      </a>
+      <nav class="main-nav">
+        <a href="../../../index.html">Home</a>
+        <a href="../../../music.html">Music</a>
+        <a href="../../../index.html#plugins">Plugins</a>
+        <a href="https://www.instagram.com/sunbunnyband" target="_blank" rel="noopener">Instagram</a>
+        <a href="../index.html">&larr; Tentacles</a>
+        <a href="../index.html#downloads" class="nav-cta">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-page">
+    <a href="../index.html" class="back-link">&larr; Back to Tentacles</a>
+    <h1>Sunbunny Tentacles Full</h1>
+    <p><strong>User Manual · macOS VST3 · Version 1.0.0</strong></p>
+    <p><a href="../downloads/Tentacles%20Full%20User%20Manual.txt" download>Download this manual as plain text</a> ·
+       <a href="../downloads/SHA256SUMS.txt">Download checksums</a></p>
+
+    <h2>About</h2>
+    <p>Tentacles makes a stereo vibrato effect from up to four independently adjustable, band-limited layers. Each layer has its own vibrato, pan, filter, saturation, and drift settings.</p>
+    <p>This Mac package installs the Full edition. Lite is a separate edition with one tentacle and one set of controls. Lite does not have the Full editor&rsquo;s four-layer pad or T1&ndash;T4 selection. Lite is not included in this package.</p>
+    <p>New instances use Delay Line by default. This editor has no Algorithm selector. A saved project or host automation may retain a different Algorithm setting.</p>
+
+    <h2>Install</h2>
+    <ol>
+      <li>Quit your DAW.</li>
+      <li>If you have an older preview copy in <code>~/Library/Audio/Plug-Ins/VST3/</code>, move only <code>Sunbunny Tentacles.vst3</code> out of that folder. Keep it outside all VST3 scan folders.</li>
+      <li>Open <code>tentacles-1.0.0.pkg</code> from the ZIP and follow the macOS Installer prompts. An administrator password may be requested.</li>
+      <li>The installer places <code>Sunbunny Tentacles.vst3</code> here: <code>/Library/Audio/Plug-Ins/VST3/Sunbunny Tentacles.vst3</code>.</li>
+      <li>Open your DAW. Rescan VST3 plug-ins in its plug-in manager if Tentacles does not appear.</li>
+    </ol>
+    <p>If macOS reports that it cannot verify the package, stop. Download a fresh copy from the <a href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">official product download</a> and contact <a href="https://github.com/PilCAki/sunbunny/issues">support</a> if the message persists. Do not bypass macOS security checks.</p>
+
+    <h2>Use the Full editor</h2>
+    <p>The colored dots and T1&ndash;T4 tabs select one of four tentacles. Select a dot or tab to show that layer&rsquo;s controls. Press Enable to turn the selected layer on or off.</p>
+    <p>The pad maps Pan from left to right and filter center frequency from bottom to top. The frequency scale is logarithmic, from 80 Hz to 12 kHz. Drag a dot to change that layer&rsquo;s Pan and Freq. Double-click a dot to reset those two values for that layer.</p>
+
+    <h2>Global controls</h2>
+    <dl>
+      <dt><strong>Input</strong></dt><dd>Input gain from &minus;24 dB to +12 dB. Default: 0 dB.</dd>
+      <dt><strong>Mix</strong></dt><dd>Dry and wet balance from 0% to 100%. At 0% the effect is dry; at 100% it is fully wet. Default: 50%.</dd>
+      <dt><strong>Output</strong></dt><dd>Output gain from &minus;24 dB to +12 dB. Default: 0 dB.</dd>
+      <dt><strong>Bypass</strong></dt><dd>Turns the effect off while passing the signal through.</dd>
+    </dl>
+
+    <h2>Tentacle controls</h2>
+    <dl>
+      <dt><strong>Enable</strong></dt><dd>Includes or removes the selected layer.</dd>
+      <dt><strong>Rate</strong></dt><dd>Vibrato speed from 0.1 Hz to 10 Hz.</dd>
+      <dt><strong>Depth</strong></dt><dd>Vibrato amount from 0% to 100%.</dd>
+      <dt><strong>Pan</strong></dt><dd>Stereo position from 100 L through C to 100 R.</dd>
+      <dt><strong>Freq</strong></dt><dd>Band-pass filter center from 80 Hz to 12 kHz on a logarithmic scale.</dd>
+      <dt><strong>Q</strong></dt><dd>Bandwidth setting from 0.3 to 10. This value has no unit.</dd>
+      <dt><strong>Drive</strong></dt><dd>Saturation amount from 0% to 100%.</dd>
+      <dt><strong>Drift</strong></dt><dd>Amount of movement over time in Rate, Pan, and Freq, from 0% to 100%.</dd>
+    </dl>
+
+    <h2>Factory initial settings</h2>
+    <p>Input and Output are 0 dB. Mix is 50%. T1 and T2 are enabled. T3 and T4 are disabled.</p>
+    <ul>
+      <li><strong>T1:</strong> Rate 1.8 Hz, Depth 50%, Pan 70 L, Freq 800 Hz, Q 1.2, Drive 20%, Drift 15%.</li>
+      <li><strong>T2:</strong> Rate 2.5 Hz, Depth 40%, Pan 50 R, Freq 2 kHz, Q 1.5, Drive 10%, Drift 20%.</li>
+      <li><strong>T3:</strong> Rate 3.2 Hz, Depth 35%, Pan 30 L, Freq 4 kHz, Q 1.8, Drive 15%, Drift 10%.</li>
+      <li><strong>T4:</strong> Rate 0.7 Hz, Depth 60%, Pan 80 R, Freq 500 Hz, Q 0.8, Drive 30%, Drift 25%.</li>
+    </ul>
+
+    <h2>Starting suggestions</h2>
+    <p>These suggestions are based on the control defaults. They are not auditioned or measured presets.</p>
+    <ul>
+      <li><strong>One layer:</strong> Use T1 only. Try Rate 1.8 Hz, Depth 25%, Pan C, Freq 800 Hz, Q 1.2, Drive 0%, Drift 0%, and Mix 25%. Keep Input and Output at 0 dB.</li>
+      <li><strong>Two layers:</strong> Use T1 and T2. Keep their factory Rate, Pan, Freq, and Q values. Try Depth 30% on each, Drive 0%, Drift 0%, and Mix 30%. Keep Input and Output at 0 dB.</li>
+      <li><strong>Four layers:</strong> Enable T3 and T4 with their factory settings. Try Mix at 25%, keep Input and Output at 0 dB, and adjust one layer at a time.</li>
+    </ul>
+
+    <h2>Remove</h2>
+    <ol>
+      <li>Quit your DAW.</li>
+      <li>In Finder, choose Go &gt; Go to Folder and open <code>/Library/Audio/Plug-Ins/VST3/</code>.</li>
+      <li>Move only <code>Sunbunny Tentacles.vst3</code> to the Trash.</li>
+      <li>To clear the Installer receipt, open Terminal and run <code>sudo pkgutil --forget com.sunbunny.tentacles.mac</code>.</li>
+      <li>Reopen your DAW and rescan VST3 plug-ins.</li>
+    </ol>
+
+    <h2>Tested scope</h2>
+    <p>The exact macOS 1.0.0 package passed signing, notarization, and Gatekeeper checks. Installation and same-version reinstall were checked. Plug-in discovery, playback, offline rendering, and project recall passed in REAPER 7.86 on an Apple Silicon Mac running macOS 26.7.2.</p>
+    <p>The package contains an Intel x86_64 slice and an Apple Silicon arm64 slice. The recorded deployment targets are macOS 10.15 for Intel and macOS 11 for Apple Silicon. These are build targets, not proof of compatibility in every host. Intel playback with this exact package, other DAWs, and other macOS versions have not been verified.</p>
+
+    <h2>Format, license, and support</h2>
+    <p>This macOS release is VST3 only. Read the <a href="license.html">published Tentacles license</a>.</p>
+    <p>Report a problem at <a href="https://github.com/PilCAki/sunbunny/issues">GitHub Issues</a>. Include Tentacles version 1.0.0, your macOS version and chip, DAW name and version, the steps you took, and what happened. Add a screenshot or relevant log when useful.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-catalog" aria-label="Explore the plugins">
+        <h2>Explore the plugins</h2>
+        <div class="footer-catalog-links"><a href="../../../plugins/absolutely-smashing/">Absolutely Smashing</a>
+<a href="../../../plugins/ohseethree/">Oh See Threee</a>
+<a href="../../../plugins/panoramatone/">Panoramatone</a>
+<a href="../../../plugins/tentacles/">Tentacles</a></div>
+      </nav>
+      <div class="footer-links">
+        <a href="../../../index.html">Home</a>
+        <a href="../../../music.html">Music</a>
+        <a href="license.html">License</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/PilCAki/sunbunny/discussions">Feedback &amp; Support</a>
+        <a href="https://github.com/PilCAki/sunbunny/issues">Report a Bug</a>
+      </div>
+      <p class="footer-actions">
+        <button type="button" class="footer-link-button" data-open-privacy-settings hidden>Privacy Settings</button>
+      </p>
+      <p class="footer-copy">&copy; <span id="footer-year">2026</span> Sunbunny. Free to use &mdash; no warranty.</p>
+    </div>
+  </footer>
+
+  <script src="../../../assets/js/meta-pixel.js"></script>
+  <script src="../../../assets/js/consent.js"></script>
+  <script src="../../../assets/js/app.js"></script>
+</body>
+</html>

@@ -38,62 +38,68 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Tentacles</a>
     <h1>Troubleshooting</h1>
+    <p>See the <a href="install.html">installation guide</a>,
+       <a href="user-manual.html">online user manual</a>, or
+       <a href="../downloads/Tentacles%20Full%20User%20Manual.txt" download>download the plain-text manual</a>.</p>
 
     <!-- ── Plugin not showing ───────────────────────────────────────────── -->
     <h2 id="not-showing">Plugin not showing up in my DAW</h2>
     <ol>
-      <li><strong>Verify the file location.</strong> Make sure the <code>.vst3</code>
-          file or folder is in the correct path for your OS
+      <li><strong>Verify the file location.</strong> Make sure the extracted
+          <code>.vst3</code> bundle is in the path for your OS
           (see <a href="install.html">Installation Guide</a>).</li>
       <li><strong>Rescan plugins.</strong> Most DAWs have a &ldquo;Rescan&rdquo; or
           &ldquo;Refresh&rdquo; button in their plugin manager / preferences.</li>
       <li><strong>Restart the DAW.</strong> Some hosts only detect new plugins
           on a full restart.</li>
-      <li><strong>Architecture mismatch.</strong> Make sure you downloaded the
-          build matching your system (x86_64). ARM/Apple-Silicon builds
-          are universal on macOS.</li>
-      <li><strong>Check the DAW&rsquo;s plugin blacklist.</strong> If a previous scan
-          failed, the plugin may have been blacklisted. Clear the blacklist
-          and rescan.</li>
+      <li>Confirm that your DAW scans VST3 plug-ins and check its plug-in manager
+          for scan errors or a blocked entry.</li>
     </ol>
 
-    <!-- ── macOS Gatekeeper ─────────────────────────────────────────────── -->
-    <h2 id="macos-gatekeeper">macOS: &ldquo;Cannot be opened because the developer cannot be verified&rdquo;</h2>
-    <p>This happens because the plugin is not notarized by Apple. It is safe &mdash;
-       you can verify the download&rsquo;s SHA-256 checksum
-       (<a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>).</p>
-    <h3>Fix</h3>
+    <!-- ── macOS package verification ───────────────────────────────────── -->
+    <h2 id="macos-verification">macOS reports that the package cannot be verified</h2>
+    <p>The macOS 1.0.0 ZIP contains a Developer ID-signed, Apple-notarized
+       installer package. If macOS reports that it cannot verify the package,
+       stop. Do not choose <strong>Open Anyway</strong> or remove quarantine
+       attributes in Terminal.</p>
     <ol>
-      <li>Open <strong>System Settings</strong> (or System Preferences on older macOS).</li>
-      <li>Go to <strong>Privacy &amp; Security</strong>.</li>
-      <li>Scroll down. You should see a message about the blocked file.</li>
-      <li>Click <strong>&ldquo;Open Anyway&rdquo;</strong>.</li>
-      <li>If prompted again, click <strong>&ldquo;Open&rdquo;</strong>.</li>
+      <li>Check the downloaded ZIP&rsquo;s SHA-256 against
+          <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</li>
+      <li>If it differs, discard that copy and download a fresh ZIP from the
+          <a href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">official Tentacles listing</a>.</li>
+      <li>If the checksum matches but the warning persists, stop and
+          <a href="https://github.com/PilCAki/sunbunny/issues">contact support</a>.</li>
     </ol>
-    <h3>Alternative (Terminal)</h3>
-    <pre><code>sudo xattr -rd com.apple.quarantine /Library/Audio/Plug-Ins/VST3/Sunbunny Tentacles.vst3</code></pre>
 
-    <!-- ── Windows SmartScreen ──────────────────────────────────────────── -->
-    <h2 id="windows-smartscreen">Windows: SmartScreen warning</h2>
-    <p>Because the plugin is distributed as a <code>.zip</code> (not a signed
-       installer), SmartScreen warnings are uncommon. If you do see one:</p>
-    <ol>
-      <li>Click <strong>&ldquo;More info&rdquo;</strong>.</li>
-      <li>Click <strong>&ldquo;Run anyway&rdquo;</strong>.</li>
-    </ol>
-    <p>You can verify the download integrity with:</p>
-    <pre><code>Get-FileHash .\Tentacles_Windows_VST3_*.zip -Algorithm SHA256</code></pre>
-    <p>Compare the output against
-       <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+    <!-- ── Windows file signing ─────────────────────────────────────────── -->
+    <h2 id="windows-smartscreen">Windows reports a security warning</h2>
+    <p>The Tentacles Windows plug-in binary in the inspected Gumroad download
+       did not have an embedded Authenticode signature. Do not bypass a Windows
+       security warning. Verify the ZIP&rsquo;s SHA-256 using the checksums below;
+       if the warning persists, stop and
+       <a href="https://github.com/PilCAki/sunbunny/issues">contact support</a>.</p>
+
+    <h2 id="checksums">Verify a download</h2>
+    <p>Use the filename you received from Gumroad, then compare the resulting
+       hash with <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+    <ul>
+      <li><strong>Windows PowerShell:</strong>
+          <code>Get-FileHash -Algorithm SHA256 -LiteralPath '.\your-downloaded-file.zip'</code></li>
+      <li><strong>macOS:</strong>
+          <code>shasum -a 256 'your-downloaded-file.zip'</code></li>
+      <li><strong>Linux:</strong>
+          <code>sha256sum 'your-downloaded-file.zip'</code></li>
+    </ul>
+    <p>To verify the macOS installer after extracting the ZIP, compute the
+       SHA-256 of <code>tentacles-1.0.0.pkg</code> and compare it with the
+       installer entry in the same checksum file.</p>
 
     <!-- ── Audio issues ─────────────────────────────────────────────────── -->
-    <h2>Audio glitches / high CPU</h2>
+    <h2>Audio glitches or unexpected behavior</h2>
     <ul>
-      <li>Increase your DAW&rsquo;s audio buffer size (try 512 or 1024 samples).</li>
-      <li>Make sure you are using the <strong>latest version</strong> of the plugin.</li>
-      <li>If the issue persists, please
-          <a href="https://github.com/PilCAki/sunbunny/issues">open a bug report</a>
-          with your OS, DAW, buffer size, and sample rate.</li>
+      <li>Note the control values and steps that reproduce the behavior.</li>
+      <li>Include your operating system, DAW name and version, buffer size, and sample rate in a
+          <a href="https://github.com/PilCAki/sunbunny/issues">bug report</a>.</li>
     </ul>
 
     <!-- ── Still stuck ──────────────────────────────────────────────────── -->

@@ -38,6 +38,8 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Panoramatone</a>
     <h1>Troubleshooting</h1>
+    <p>Current downloads are on the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad product page</a>. The current macOS package is version 1.0.0; Windows and Linux ZIPs retain the v0.2.0-dev-6 package label.</p>
+    <p><a href="panoramatone-user-manual.txt">Read the macOS 1.0.0 user manual (.txt)</a>.</p>
 
     <!-- ── Plugin not showing ───────────────────────────────────────────── -->
     <h2 id="not-showing">Plugin not showing up in my DAW</h2>
@@ -49,48 +51,31 @@
           &ldquo;Refresh&rdquo; button in their plugin manager / preferences.</li>
       <li><strong>Restart the DAW.</strong> Some hosts only detect new plugins
           on a full restart.</li>
-      <li><strong>Architecture mismatch.</strong> Make sure you downloaded the
-          build matching your system (x86_64). ARM/Apple-Silicon builds
-          are universal on macOS.</li>
+      <li><strong>Architecture mismatch.</strong> The macOS package includes arm64 and x86_64 slices. Playback was tested on Apple Silicon with macOS 26.7.2 and REAPER 7.86; Intel host playback is unverified.</li>
       <li><strong>Check the DAW&rsquo;s plugin blacklist.</strong> If a previous scan
           failed, the plugin may have been blacklisted. Clear the blacklist
           and rescan.</li>
     </ol>
 
-    <!-- ── macOS Gatekeeper ─────────────────────────────────────────────── -->
-    <h2 id="macos-gatekeeper">macOS: &ldquo;Cannot be opened because the developer cannot be verified&rdquo;</h2>
-    <p>This happens because the plugin is not notarized by Apple. It is safe &mdash;
-       you can verify the download&rsquo;s SHA-256 checksum
-       (<a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>).</p>
-    <h3>Fix</h3>
-    <ol>
-      <li>Open <strong>System Settings</strong> (or System Preferences on older macOS).</li>
-      <li>Go to <strong>Privacy &amp; Security</strong>.</li>
-      <li>Scroll down. You should see a message about the blocked file.</li>
-      <li>Click <strong>&ldquo;Open Anyway&rdquo;</strong>.</li>
-      <li>If prompted again, click <strong>&ldquo;Open&rdquo;</strong>.</li>
-    </ol>
-    <h3>Alternative (Terminal)</h3>
-    <pre><code>sudo xattr -rd com.apple.quarantine /Library/Audio/Plug-Ins/VST3/Panoramatone.vst3</code></pre>
+    <!-- ── macOS Installer ──────────────────────────────────────────────── -->
+    <h2 id="macos-installer">macOS Installer reports a verification problem</h2>
+    <p>The current macOS 1.0.0 package is signed with Developer ID and notarized by Apple. Download a fresh <code>panoramatone-1.0.0.zip</code> from the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad page</a>, then compare its SHA-256 value with <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+    <p>Open the PKG in macOS Installer normally. If the warning persists, stop and contact support with the exact message. Do not remove quarantine or force-open the installer.</p>
 
-    <!-- ── Windows SmartScreen ──────────────────────────────────────────── -->
-    <h2 id="windows-smartscreen">Windows: SmartScreen warning</h2>
-    <p>Because the plugin is distributed as a <code>.zip</code> (not a signed
-       installer), SmartScreen warnings are uncommon. If you do see one:</p>
-    <ol>
-      <li>Click <strong>&ldquo;More info&rdquo;</strong>.</li>
-      <li>Click <strong>&ldquo;Run anyway&rdquo;</strong>.</li>
-    </ol>
-    <p>You can verify the download integrity with:</p>
-    <pre><code>Get-FileHash .\Panoramatone_Windows_VST3_*.zip -Algorithm SHA256</code></pre>
-    <p>Compare the output against
-       <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+    <h2 id="checksum-mismatch">Checksum does not match</h2>
+    <p>Download the package again from the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad page</a> and compare the ZIP with <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+    <p>On macOS, run:</p>
+    <pre><code>shasum -a 256 panoramatone-1.0.0.zip</code></pre>
+    <p>On Linux, run:</p>
+    <pre><code>sha256sum Panoramatone_Linux_VST3_v0.2.0-dev-6.zip</code></pre>
+    <p>On Windows PowerShell, run:</p>
+    <pre><code>Get-FileHash .\Panoramatone_Windows_VST3_v0.2.0-dev-6.zip -Algorithm SHA256</code></pre>
 
     <!-- ── Audio issues ─────────────────────────────────────────────────── -->
     <h2>Audio glitches / high CPU</h2>
     <ul>
       <li>Increase your DAW&rsquo;s audio buffer size (try 512 or 1024 samples).</li>
-      <li>Make sure you are using the <strong>latest version</strong> of the plugin.</li>
+      <li>Check the package label: macOS 1.0.0; Windows/Linux v0.2.0-dev-6.</li>
       <li>If the issue persists, please
           <a href="https://github.com/PilCAki/sunbunny/issues">open a bug report</a>
           with your OS, DAW, buffer size, and sample rate.</li>

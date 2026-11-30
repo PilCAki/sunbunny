@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sunbunny Absolutely Smashing — RMS and LUFS-maxxing extreme clipper</title>
-  <meta name="description" content="Absolutely Smashing is an RMS and LUFS-maxxing extreme clipper VST3 plugin. Dual input/output EQ stages, auto gain normalization, LUFS-aware loudness boost, and comprehensive metering (rail %, LUFS-S, LUFS-M, true peak, RMS). Designed to push your mix to +3 LUFS and beyond. Pay what you want.">
+  <title>Sunbunny Absolutely Smashing — hard clipper VST3</title>
+  <meta name="description" content="A hard clipper with input and output EQ, Auto-Gain, LUFS Boost, oversampling, and short-term loudness metering. Three platform-specific VST3 downloads are available on Gumroad.">
   <link rel="icon" href="../../assets/headshot.png" type="image/png">
   <link rel="stylesheet" href="../../style.css?v=3b3da6b77b98">
   <script>
@@ -41,7 +41,7 @@
     <div class="container hero-inner">
       <div class="hero-text">
         <h1 class="hero-title" id="plugin-name">Sunbunny Absolutely Smashing</h1>
-        <p class="hero-tagline" id="plugin-tagline">RMS and LUFS-maxxing extreme clipper — designed to get you to +3 LUFS and higher.</p>
+        <p class="hero-tagline" id="plugin-tagline">Hard clipping with input and output EQ, Auto-Gain, LUFS Boost, oversampling, and short-term loudness metering.</p>
 
         <div class="hero-buttons" id="download-buttons">
           <a href="https://sunbunnyplugins.gumroad.com/l/absolutelysmashing" class="btn btn-primary" target="_blank" rel="noopener">
@@ -53,6 +53,10 @@
 
         <div class="hero-secondary">
           <a href="docs/install.html">Installation</a>
+          <span class="dot">&middot;</span>
+          <a href="downloads/absolutely-smashing-user-manual-1.0.0.txt" download>User Manual</a>
+          <span class="dot">&middot;</span>
+          <a href="docs/changelog.html">Changelog</a>
           <span class="dot">&middot;</span>
           <a href="docs/troubleshooting.html">Troubleshooting</a>
           <span class="dot">&middot;</span>
@@ -73,7 +77,7 @@
       <h2>Screenshots</h2>
       <div class="screenshot-grid">
                 <div class="screenshot-card">
-          <img src="../../assets/plugins/absolutely-smashing/screenshots/absolutely smashing vst screenshot.png" alt="Absolutely Smashing plugin UI — RMS and LUFS-maxxing extreme clipper" loading="lazy">
+          <img src="../../assets/plugins/absolutely-smashing/screenshots/absolutely smashing vst screenshot.png" alt="Absolutely Smashing hard clipper plug-in interface" loading="lazy">
         </div>
       </div>
     </div>
@@ -84,16 +88,13 @@
     <div class="container">
       <h2>What It Does</h2>
       <ul class="feature-list">
-                <li><strong>RMS &amp; LUFS-maxxing extreme clipper</strong> — designed to push your mix to +3 LUFS and higher.</li>
-        <li><strong>Input EQ (Lo + Hi)</strong> — shape the signal before clipping with adjustable frequency and gain controls.</li>
-        <li><strong>Output EQ (Lo + Hi)</strong> — sculpt the clipped tone with a second EQ stage after the clipper.</li>
-        <li><strong>Auto Gain normalization</strong> — automatically compensates for loudness changes so you hear the tone, not the volume.</li>
-        <li><strong>LUFS Boost</strong> — push loudness with a dedicated LUFS-aware boost control.</li>
-        <li><strong>Comprehensive metering</strong> — rail percentage, LUFS short-term &amp; momentary, true peak, RMS, and peak hold displays.</li>
-        <li><strong>Oversampling</strong> — selectable oversampling for cleaner clipping at high gain settings.</li>
-        <li><strong>Zero latency</strong> — no look-ahead, no latency. Smash in real time.</li>
-        <li><strong>VST3 format</strong> — works in every major DAW (Ableton, FL Studio, Reaper, Bitwig, Logic via wrapper, etc.).</li>
-        <li><strong>Windows, macOS, Linux</strong> — all three platforms supported.</li>
+                <li><strong>Hard clipping</strong> with input and output low- and high-shelf EQ.</li>
+        <li><strong>Auto-Gain</strong> — true-peak normalization before the Output trim; on by default.</li>
+        <li><strong>LUFS Boost</strong> — blends inverse K-weighting through flat to K-weighting; it is not a loudness target.</li>
+        <li><strong>Oversampling</strong> — 1x, 2x, 4x, or 8x; the source default is 8x - Smooth.</li>
+        <li><strong>Level readings</strong> — Rail density near the recent peak after Auto-Gain, RMS and 3-second short-term LUFS before Output trim, estimated true peak, peak, and post-trim output.</li>
+        <li><strong>Measured package latency</strong> — the signed Mac 1.0.0 package reports 4 samples; host compensation was not measured.</li>
+        <li><strong>VST3 format</strong> — the current Windows, macOS, and Linux downloads are separate platform ZIP files.</li>
         <li><strong>Pay what you want</strong> — $0 minimum. No sign-up, no activation, no telemetry.</li>
       </ul>
     </div>
@@ -102,27 +103,29 @@
   <!-- ═══════════════════════════ SYSTEM REQUIREMENTS ════════════════════════ -->
   <section class="sysreq">
     <div class="container">
-      <h2>System Requirements</h2>
+      <h2>Platform and Compatibility Scope</h2>
       <div class="sysreq-grid">
         <div class="sysreq-card">
           <h3>&oplus; Windows</h3>
           <ul>
-            <li>Windows 10 or later (64-bit)</li>
-            <li>Any VST3-compatible host</li>
+            <li>A separate Windows VST3 ZIP is available on Gumroad.</li>
+            <li>This page does not state a minimum Windows version or host qualification.</li>
           </ul>
         </div>
         <div class="sysreq-card">
-          <h3>&#8984; macOS</h3>
+          <h3>&#8984; macOS · VST3 1.0.0</h3>
           <ul>
-            <li>macOS 11 Big Sur or later (Intel &amp; Apple Silicon)</li>
-            <li>Any VST3-compatible host</li>
+            <li>Developer ID signed, notarized, and stapled installer package inside the Mac ZIP.</li>
+            <li>Runtime tested on Apple Silicon macOS 26.7.2 in REAPER 7.86 (stereo, 48 kHz).</li>
+            <li>The Intel slice passed architecture and signature checks; Intel DAW playback was not tested.</li>
+            <li>Declared deployment targets: macOS 11 for arm64 and macOS 10.15 for x86_64. These are build targets, not broader runtime qualification.</li>
           </ul>
         </div>
         <div class="sysreq-card">
           <h3>&#128039; Linux</h3>
           <ul>
-            <li>Ubuntu 20.04+ / Fedora 34+ or equivalent (x86_64)</li>
-            <li>Any VST3-compatible host (Bitwig, Reaper, Ardour, etc.)</li>
+            <li>A separate Linux VST3 ZIP is available on Gumroad.</li>
+            <li>This page does not state a minimum Linux version or host qualification.</li>
           </ul>
         </div>
       </div>
@@ -133,19 +136,18 @@
   <section class="downloads" id="downloads">
     <div class="container">
       <h2>Downloads</h2>
-      <p>Hosted on Gumroad &mdash; pay what you want ($0 minimum).
-         All platforms included in one download.</p>
+      <p>Choose the matching platform ZIP on Gumroad. Windows, macOS, and Linux are three separate files; the Mac 1.0.0 ZIP contains the signed and notarized VST3 installer.</p>
 
       <div class="download-cards" id="download-cards">
                 <div class="dl-card dl-card-gumroad">
           <h3>Get on Gumroad</h3>
-          <p>Windows, macOS &amp; Linux VST3 included.</p>
+          <p>Separate Windows, macOS, and Linux VST3 ZIP files. Select one platform on Gumroad.</p>
           <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/absolutelysmashing" target="_blank" rel="noopener">Get Absolutely Smashing</a>
           <p class="pwyw-note">Pay what you want &mdash; $0 minimum. Pay more if you’d like to support development.</p>
         </div>
       </div>
-
-      
+      <p>For the Mac 1.0.0 installer, compare the ZIP hash with the <a href="downloads/SHA256SUMS.txt" download>SHA-256 checksums</a> before opening it.</p>
+      <p><a href="downloads/absolutely-smashing-user-manual-1.0.0.txt" download>Download the macOS 1.0.0 User Manual</a></p>
     </div>
   </section>
 

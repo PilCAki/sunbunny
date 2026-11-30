@@ -1,0 +1,95 @@
+SUNBUNNY TENTACLES
+USER MANUAL
+macOS VST3 - version 1.0.0
+
+ABOUT
+
+Tentacles makes a stereo vibrato effect from up to four independently adjustable, band-limited layers. Each layer has its own vibrato, pan, filter, saturation, and drift settings.
+
+This Mac package installs the Full edition. Lite is a separate edition with one tentacle and one set of controls. Lite does not have the Full editor's four-layer pad or T1-T4 selection. Lite is not included in this package.
+
+New instances use Delay Line by default. This editor has no Algorithm selector. A saved project or host automation may retain a different Algorithm setting.
+
+INSTALL
+
+1. Quit your DAW.
+2. If you have an older preview copy in ~/Library/Audio/Plug-Ins/VST3/, move only Sunbunny Tentacles.vst3 out of that folder. Keep it outside all VST3 scan folders.
+3. Open tentacles-1.0.0.pkg from the ZIP and follow the macOS Installer prompts. An administrator password may be requested.
+4. The installer places Sunbunny Tentacles.vst3 here
+   /Library/Audio/Plug-Ins/VST3/Sunbunny Tentacles.vst3
+5. Open your DAW. Rescan VST3 plug-ins in its plug-in manager if Tentacles does not appear.
+
+If macOS reports that it cannot verify the package, stop. Download a fresh copy from the official product download and contact support if the message persists. Do not bypass macOS security checks.
+
+USE THE FULL EDITOR
+
+The colored dots and T1-T4 tabs select one of four tentacles. Select a dot or tab to show that layer's controls. Press Enable to turn the selected layer on or off.
+
+The pad maps Pan from left to right and filter center frequency from bottom to top. The frequency scale is logarithmic, from 80 Hz to 12 kHz. Drag a dot to change that layer's Pan and Freq. Double-click a dot to reset those two values for that layer.
+
+GLOBAL CONTROLS
+
+INPUT - Input gain from -24 dB to +12 dB. The default is 0 dB.
+MIX - Dry and wet balance from 0% to 100%. At 0% the effect is dry. At 100% it is fully wet. The default is 50%.
+OUTPUT - Output gain from -24 dB to +12 dB. The default is 0 dB.
+BYPASS - Turns the effect off while passing the signal through.
+
+TENTACLE CONTROLS
+
+ENABLE - Includes or removes the selected layer.
+RATE - Vibrato speed from 0.1 Hz to 10 Hz.
+DEPTH - Vibrato amount from 0% to 100%.
+PAN - Stereo position from 100 L through C to 100 R.
+FREQ - Band-pass filter center from 80 Hz to 12 kHz. The scale is logarithmic.
+Q - Bandwidth setting from 0.3 to 10. This value has no unit.
+DRIVE - Saturation amount from 0% to 100%.
+DRIFT - Amount of movement over time in Rate, Pan, and Freq, from 0% to 100%.
+
+Factory initial settings
+
+Input and Output are 0 dB. Mix is 50%. T1 and T2 are enabled. T3 and T4 are disabled.
+
+T1 - Rate 1.8 Hz, Depth 50%, Pan 70 L, Freq 800 Hz, Q 1.2, Drive 20%, Drift 15%
+T2 - Rate 2.5 Hz, Depth 40%, Pan 50 R, Freq 2 kHz, Q 1.5, Drive 10%, Drift 20%
+T3 - Rate 3.2 Hz, Depth 35%, Pan 30 L, Freq 4 kHz, Q 1.8, Drive 15%, Drift 10%
+T4 - Rate 0.7 Hz, Depth 60%, Pan 80 R, Freq 500 Hz, Q 0.8, Drive 30%, Drift 25%
+
+STARTING SUGGESTIONS
+
+These are suggestions based on the control defaults, not auditioned or measured presets.
+
+- One layer. Use T1 only. Try Rate 1.8 Hz, Depth 25%, Pan C, Freq 800 Hz, Q 1.2, Drive 0%, Drift 0%, and Mix 25%. Keep Input and Output at 0 dB.
+- Two layers. Use T1 and T2. Keep their factory Rate, Pan, Freq, and Q values. Try Depth 30% on each, Drive 0%, Drift 0%, and Mix 30%. Keep Input and Output at 0 dB.
+- Four layers. Enable T3 and T4 with their factory settings. Try Mix at 25%, keep Input and Output at 0 dB, and adjust one layer at a time.
+
+REMOVE
+
+1. Quit your DAW.
+2. In Finder, choose Go > Go to Folder and open
+   /Library/Audio/Plug-Ins/VST3/
+3. Move only Sunbunny Tentacles.vst3 to the Trash.
+4. To clear the Installer receipt, open Terminal and run
+   sudo pkgutil --forget com.sunbunny.tentacles.mac
+5. Reopen your DAW and rescan VST3 plug-ins.
+
+TESTED SCOPE
+
+The exact macOS 1.0.0 package passed signing, notarization, and Gatekeeper checks. Installation and same-version reinstall were checked. Plug-in discovery, playback, offline rendering, and project recall passed in REAPER 7.86 on an Apple Silicon Mac running macOS 26.7.2.
+
+The package contains an Intel x86_64 slice and an Apple Silicon arm64 slice. The recorded deployment targets are macOS 10.15 for Intel and macOS 11 for Apple Silicon. These are build targets, not proof of compatibility in every host. Intel playback with this exact package, other DAWs, and other macOS versions have not been verified.
+
+FORMAT
+
+This macOS release is VST3 only.
+
+LICENSE
+
+Published usage terms
+https://pilcaki.github.io/sunbunny/plugins/tentacles/docs/license.html
+
+SUPPORT
+
+Report a problem at
+https://github.com/PilCAki/sunbunny/issues
+
+Include Tentacles version 1.0.0, your macOS version and chip, DAW name and version, the steps you took, and what happened. Add a screenshot or relevant log when useful.

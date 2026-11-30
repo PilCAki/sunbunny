@@ -1,0 +1,2 @@
+# Preserve the bytes of the verified Gumroad manual.
+plugins/panoramatone/docs/panoramatone-user-manual.txt -text whitespace=cr-at-eol

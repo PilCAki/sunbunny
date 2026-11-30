@@ -118,10 +118,9 @@
           <h2>Privacy Choice</h2>
           <p>
             Sunbunny is a very small independent company just getting started.
-            If you allow Meta Pixel, it helps us measure whether our ads are
-            bringing people to the right pages and download links. This is
-            optional, the site still works if you reject, and you can change
-            your choice later in Privacy Settings.
+            If you allow Meta Pixel, it records page views to measure advertising.
+            The site still works if you reject. You can change your choice in
+            Privacy Settings.
           </p>
         </div>
         <div class="consent-banner__actions">
@@ -180,7 +179,7 @@
 
     if (status === STATE_ACCEPTED) {
       statusEl.textContent = "Meta Pixel is currently allowed on this browser.";
-      detailEl.textContent = "Sunbunny uses it for ad measurement and download-button analytics only. You can turn it off for future page loads at any time.";
+      detailEl.textContent = "Sunbunny uses it to record page views for ad measurement. You can turn it off for future page loads at any time.";
       actionAreaEl.innerHTML = '<button type="button" class="consent-btn consent-btn--secondary" data-withdraw-consent>Turn Off Meta Pixel</button>';
       actionAreaEl.querySelector("[data-withdraw-consent]")?.addEventListener("click", withdrawConsent);
       return;
@@ -195,7 +194,7 @@
     }
 
     statusEl.textContent = "Meta Pixel is waiting for your choice.";
-    detailEl.textContent = "If you opt in, Sunbunny will use it to measure ad performance and download-button clicks. The site still works if you reject.";
+    detailEl.textContent = "If you opt in, Sunbunny records page views to measure advertising. The site still works if you reject.";
     actionAreaEl.innerHTML = `
       <button type="button" class="consent-btn consent-btn--primary" data-allow-consent>Accept</button>
       <button type="button" class="consent-btn consent-btn--secondary" data-reject-consent>Reject</button>

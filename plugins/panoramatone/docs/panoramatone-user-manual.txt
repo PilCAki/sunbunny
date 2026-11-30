@@ -1,0 +1,106 @@
+SUNBUNNY PANORAMATONE
+User Manual · macOS 1.0.0 · VST3
+
+WHAT IT DOES
+Panoramatone adds stereo pitch vibrato to audio. Its low-frequency oscillator modulates an all-pass vibrato stage. Insert it as an audio effect on a stereo track or bus and feed audio through it. It is not a MIDI instrument. This package installs VST3 only.
+
+QUICK START
+The default state is Drive 0.0 dB, Depth 55%, Rate 5.20 Hz, Width 50%, Smear 0%, Warmth 0%, Mix 100%, Output 0.0 dB, with Phase Invert off.
+
+Three suggested starting points
+These combinations are suggestions for auditioning, not factory presets or measured results. Adjust Output to match the loudness of bypass.
+
+Gentle shimmer — Drive 0 dB, Depth 25%, Rate 3.0 Hz, Width 50%, Smear 0%, Warmth 0%, Mix 30%, Output 0 dB, Phase Invert off.
+
+Slow, restrained movement — Drive 0 dB, Depth 20%, Rate 1.2 Hz, Width 40%, Smear 20%, Warmth 0%, Mix 35%, Output 0 dB, Phase Invert off.
+
+Wide, stronger vibrato — Drive 0 dB, Depth 65%, Rate 5.0 Hz, Width 85%, Smear 0%, Warmth 0%, Mix 65%, Output 0 dB, Phase Invert off.
+
+Increase Mix for more vibrato, then adjust Depth for pitch movement and Rate for its speed. Try the settings on audio you know, such as a sustained vocal, guitar, keyboard, or pad.
+
+CONTROLS
+Drag a knob to change it. Its readout shows the value and unit. Click the readout to type a value. Select the info icon for product information.
+
+Drive — −12 to +6 dB, default 0 dB
+Controls gain-compensated saturation. It changes harmonic density rather than serving as a volume control. Raise Drive for stronger saturation and use Output to set final level.
+
+Depth — 0 to 100%, default 55%
+Sets the amount of pitch modulation.
+
+Rate — 0.20 to 9.00 Hz, default 5.20 Hz
+Sets modulation speed in cycles per second. The knob has a logarithmic taper.
+
+Width — 0 to 100%, default 50%
+Sets the LFO phase offset between left and right channels. At 0% both channels use the same LFO phase. At 100% they are offset by half a cycle, or 180 degrees.
+
+Smear — 0 to 100%, default 0%
+Blends more unmodulated low-frequency signal back into the vibrato path as you raise it. The split is fixed at about 250 Hz. The control is an amount, not a frequency.
+
+Warmth — 0 to 100%, default 0%
+Blends in a fixed EQ color before Drive. It changes the signal feeding the saturation stage.
+
+Mix — 0 to 100%, default 100%
+Blends the unmodulated signal with the vibrato signal. Zero selects the unmodulated path and 100 selects the vibrato path. Drive and Warmth are upstream, so Mix at 0% does not bypass those controls.
+
+Output — −12 to +12 dB, default 0 dB
+Sets final output level after the effect blend.
+
+Phase Invert — off or on, default off
+Flips the polarity of the vibrato signal before the Mix control. This can change how the vibrato and unmodulated signals combine at intermediate Mix settings.
+
+Bypass
+There is no bypass switch on the editor panel. Use your DAW's plug-in bypass to pass the stereo input through unchanged. The VST3 also exposes a Bypass parameter to hosts that provide parameter automation.
+
+ADVANCED WARMTH PARAMETERS
+The normal editor hides the experimental warmth tuning panel. Some DAWs may list its [W] parameters for automation. These adjust the maximum Warmth EQ curve and are not needed for normal use. Leave them at their defaults unless you intend to tune that curve.
+
+[W] HP Freq — 70 to 200 Hz, default 120 Hz
+[W] LP Freq — 3,000 to 9,000 Hz, default 4,500 Hz
+[W] Body Gain — 0 to +6 dB, default +0.5 dB
+[W] Body Freq — 120 to 400 Hz, default 330 Hz
+[W] Body Q — 0.40 to 1.20, default 0.70
+[W] Body Enable — on or off, default on
+[W] Pres Gain — −6 to 0 dB, default −1 dB
+[W] Pres Freq — 1,500 to 5,000 Hz, default 3,000 Hz
+[W] Pres Q — 0.40 to 1.50, default 0.80
+[W] Pres Enable — on or off, default on
+
+INSTALL
+1. Quit your DAW. Unzip panoramatone-1.0.0.zip.
+2. Open panoramatone-1.0.0.pkg in macOS Installer and follow the prompts. The signed and notarized installer may ask for an administrator password.
+3. Reopen your DAW and rescan VST3 plug-ins if Panoramatone is not listed.
+
+The installer places the VST3 system-wide at
+/Library/Audio/Plug-Ins/VST3/Sunbunny Panoramatone.vst3
+
+If you previously installed a preview, quit your DAW first. In Finder use Go > Go to Folder and open ~/Library/Audio/Plug-Ins/VST3/. Move only the older Sunbunny Panoramatone.vst3 bundle out of the scan folder and keep it as a backup. Do not leave duplicate copies in VST3 scan folders.
+
+Third-party license notices are installed at
+/Library/Application Support/Sunbunny/panoramatone/
+
+If macOS Installer says it cannot verify the package, download a fresh copy from the Gumroad product page and try again. If the warning persists, reply to your Gumroad receipt with the exact message. Do not remove quarantine or force-open the installer.
+
+UNINSTALL
+1. Quit your DAW.
+2. In Finder use Go > Go to Folder and open /Library/Audio/Plug-Ins/VST3/.
+3. Move only Sunbunny Panoramatone.vst3 to the Trash.
+4. Reopen your DAW and rescan VST3 plug-ins.
+
+To clear the Installer receipt, run this command in Terminal after removing the plug-in
+sudo pkgutil --forget com.sunbunny.panoramatone.mac
+
+The command forgets the receipt and does not remove plug-in files. If you also remove the product's license notices, delete only /Library/Application Support/Sunbunny/panoramatone/.
+
+MAC COMPATIBILITY
+The package contains Intel x86_64 and Apple Silicon arm64 slices. Its Start Here guide lists macOS 10.15 as the Intel target and macOS 11 as the Apple Silicon target. These are build targets, not tests of every Mac or DAW.
+
+The exact signed 1.0.0 installer was verified on Apple Silicon with macOS 26.7.2 and REAPER 7.86, including installation, plug-in discovery, playback, offline rendering, project recall, and reinstall. The Intel slice is present and was verified, but playback in an Intel DAW has not been tested for this release. Other hosts and macOS versions have not been verified for this exact package.
+
+SUPPORT
+For product help, reply to your Gumroad receipt. Include Panoramatone 1.0.0, your macOS version, whether your Mac uses Apple Silicon or Intel, your DAW and version, and the steps or exact error message.
+
+For general questions use Sunbunny Discussions
+https://github.com/PilCAki/sunbunny/discussions
+
+For reproducible bug reports use Sunbunny Issues
+https://github.com/PilCAki/sunbunny/issues

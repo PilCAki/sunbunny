@@ -38,10 +38,23 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Panoramatone</a>
     <h1>Changelog</h1>
-    <p>All releases are listed below, newest first.</p>
+    <p>Current platform packages and their tested scope.</p>
 
-    <div id="changelog-entries">
-      <p>No releases yet.</p>
+    <div class="changelog-entry">
+      <h2>macOS VST3 &middot; 1.0.0</h2>
+      <p class="date">Current macOS package</p>
+      <ul>
+        <li>ZIP contains a Developer ID-signed, Apple-notarized PKG and a Start Here guide.</li>
+        <li>Includes Apple Silicon arm64 and Intel x86_64 slices.</li>
+        <li>Tested on Apple Silicon with macOS 26.7.2 and REAPER 7.86. Intel host playback has not been tested.</li>
+      </ul>
+      <p><a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Get the current package on Gumroad</a></p>
+    </div>
+
+    <div class="changelog-entry">
+      <h2>Windows and Linux VST3 &middot; v0.2.0-dev-6</h2>
+      <p>These are separate legacy non-Mac downloads. Their VST3 metadata reports plug-in version 1.0.0. Package and platform checksums are listed in <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+      <p><a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Open the Gumroad product page</a></p>
     </div>
   </main>
 
@@ -75,11 +88,10 @@
     window.PLUGIN_CONFIG = {
       name:         "Sunbunny Panoramatone",
       slug:         "panoramatone",
-      latestVersion: "",
-      owner:        "PilCAki",
-      repo:         "sunbunny",
-      releasesUrl:  "https://api.github.com/repos/PilCAki/sunbunny/releases",
-      releasesPage: "https://github.com/PilCAki/sunbunny/releases",
+      latestVersion: "1.0.0",
+      downloadType: "gumroad",
+      gumroadUrl:   "https://sunbunnyplugins.gumroad.com/l/panoramatone",
+      releasesPage: "https://sunbunnyplugins.gumroad.com/l/panoramatone",
       discussions:  "https://github.com/PilCAki/sunbunny/discussions",
       issuesUrl:    "https://github.com/PilCAki/sunbunny/issues"
     };

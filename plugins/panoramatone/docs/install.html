@@ -38,25 +38,20 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Panoramatone</a>
     <h1>Installation Guide</h1>
-    <p>Sunbunny Panoramatone is distributed as a <strong>VST3 plugin</strong>.
-       Download the zip for your platform, extract it, and copy the plugin to
-       the correct folder.</p>
+    <p>Panoramatone is a <strong>VST3 audio effect</strong>. Current downloads are on the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad product page</a>. The macOS 1.0.0 package is a signed and notarized installer. Windows and Linux downloads retain the legacy package label v0.2.0-dev-6; their VST3 metadata reports plug-in version 1.0.0.</p>
+    <p><a href="panoramatone-user-manual.txt">Read the macOS 1.0.0 user manual (.txt)</a>.</p>
 
     <!-- ── Windows ──────────────────────────────────────────────────────── -->
     <h2>&oplus; Windows</h2>
     <ol>
-      <li>Download the <strong>Windows VST3</strong> zip from the
-          <a href="../index.html#downloads">Downloads</a> section.</li>
+      <li>Open the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Gumroad product page</a> and download the Windows VST3 ZIP labeled <strong>v0.2.0-dev-6</strong>.</li>
       <li>Extract (right-click &rarr; <em>Extract All&hellip;</em>).</li>
       <li>Copy the <code>.vst3</code> file (or folder) to:
         <pre><code>C:\Program Files\Common Files\VST3\</code></pre>
       </li>
       <li>Open your DAW and rescan plugins:
         <ul>
-          <li><strong>Ableton Live:</strong> Options &rarr; Preferences &rarr; Plug-Ins &rarr; Rescan</li>
-          <li><strong>FL Studio:</strong> Options &rarr; Manage Plugins &rarr; Start scan</li>
-          <li><strong>Reaper:</strong> Options &rarr; Preferences &rarr; Plug-ins &rarr; VST &rarr; Re-scan</li>
-          <li><strong>Bitwig:</strong> Settings &rarr; Plug-ins &rarr; Rescan</li>
+          <li>Use your host&rsquo;s plug-in manager to rescan VST3 plug-ins.</li>
         </ul>
       </li>
     </ol>
@@ -64,21 +59,18 @@
     <!-- ── macOS ────────────────────────────────────────────────────────── -->
     <h2>&#8984; macOS</h2>
     <ol>
-      <li>Download the <strong>macOS VST3</strong> zip.</li>
-      <li>Double-click the zip to extract.</li>
-      <li>Copy the <code>.vst3</code> bundle to:
-        <pre><code>/Library/Audio/Plug-Ins/VST3/</code></pre>
-        <p>(Or for current user only: <code>~/Library/Audio/Plug-Ins/VST3/</code>)</p>
-      </li>
-      <li>If macOS blocks the file, see
-          <a href="troubleshooting.html#macos-gatekeeper">Gatekeeper troubleshooting</a>.</li>
-      <li>Open your DAW and rescan plugins.</li>
+      <li>Quit your DAW.</li>
+      <li>From the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Gumroad product page</a>, download <code>panoramatone-1.0.0.zip</code> and extract it.</li>
+      <li>Open <code>panoramatone-1.0.0.pkg</code> in macOS Installer and follow the prompts. The Developer ID-signed, notarized installer may ask for an administrator password.</li>
+      <li>Reopen your DAW and rescan VST3 plug-ins if Panoramatone is not listed.</li>
     </ol>
+    <p>The installer places the plug-in at <code>/Library/Audio/Plug-Ins/VST3/Sunbunny Panoramatone.vst3</code>.</p>
+    <p>The package includes arm64 and x86_64 slices. Installation, discovery, playback, offline rendering, project recall, and reinstall were tested on Apple Silicon with macOS 26.7.2 and REAPER 7.86. Intel host playback is unverified. See <a href="troubleshooting.html#macos-installer">macOS troubleshooting</a> if Installer reports a problem.</p>
 
     <!-- ── Linux ────────────────────────────────────────────────────────── -->
     <h2>&#128039; Linux</h2>
     <ol>
-      <li>Download the <strong>Linux VST3</strong> zip.</li>
+      <li>Open the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Gumroad product page</a> and download the Linux VST3 ZIP labeled <strong>v0.2.0-dev-6</strong>.</li>
       <li>Extract:
         <pre><code>unzip Panoramatone_Linux_VST3_*.zip</code></pre>
       </li>
@@ -87,12 +79,11 @@
 # or system-wide:
 /usr/lib/vst3/</code></pre>
       </li>
-      <li>Rescan in your DAW (Bitwig, Reaper, Ardour, etc.).</li>
+      <li>Use your host&rsquo;s plug-in manager to rescan VST3 plug-ins.</li>
     </ol>
 
     <h2>DAW Rescan Tips</h2>
-    <p>Most DAWs auto-scan the standard VST3 paths on startup. If the plugin
-       doesn&rsquo;t appear:</p>
+    <p>If the plug-in doesn&rsquo;t appear after installation:</p>
     <ul>
       <li>Make sure the <code>.vst3</code> file/folder is in the right directory.</li>
       <li>Trigger a manual rescan from your DAW&rsquo;s plugin manager.</li>

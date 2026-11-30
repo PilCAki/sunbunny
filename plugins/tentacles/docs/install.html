@@ -38,67 +38,77 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Tentacles</a>
     <h1>Installation Guide</h1>
-    <p>Sunbunny Tentacles is distributed as a <strong>VST3 plugin</strong>.
-       Download the zip for your platform, extract it, and copy the plugin to
-       the correct folder.</p>
+    <p>Tentacles is offered as three separate platform downloads on
+       <a href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">Gumroad</a>.
+       Windows and Linux arrive as VST3 ZIPs. The macOS 1.0.0 Full download is
+       a ZIP containing a signed and notarized macOS Installer package.</p>
+    <p><a href="user-manual.html">Read the Tentacles Full user manual</a> ·
+       <a href="../downloads/Tentacles%20Full%20User%20Manual.txt" download>Download the plain-text manual</a> ·
+       <a href="../downloads/SHA256SUMS.txt">Verify checksums</a></p>
 
     <!-- ── Windows ──────────────────────────────────────────────────────── -->
     <h2>&oplus; Windows</h2>
     <ol>
-      <li>Download the <strong>Windows VST3</strong> zip from the
-          <a href="../index.html#downloads">Downloads</a> section.</li>
-      <li>Extract (right-click &rarr; <em>Extract All&hellip;</em>).</li>
-      <li>Copy the <code>.vst3</code> file (or folder) to:
+      <li>Open the Tentacles listing on
+          <a href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">Gumroad</a>
+          and download its separate Windows VST3 ZIP.</li>
+      <li>Verify its SHA-256 against
+          <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>, then extract it.</li>
+      <li>Copy the extracted <code>.vst3</code> bundle to:
         <pre><code>C:\Program Files\Common Files\VST3\</code></pre>
       </li>
-      <li>Open your DAW and rescan plugins:
-        <ul>
-          <li><strong>Ableton Live:</strong> Options &rarr; Preferences &rarr; Plug-Ins &rarr; Rescan</li>
-          <li><strong>FL Studio:</strong> Options &rarr; Manage Plugins &rarr; Start scan</li>
-          <li><strong>Reaper:</strong> Options &rarr; Preferences &rarr; Plug-ins &rarr; VST &rarr; Re-scan</li>
-          <li><strong>Bitwig:</strong> Settings &rarr; Plug-ins &rarr; Rescan</li>
-        </ul>
-      </li>
+      <li>Open your DAW and rescan VST3 plug-ins in its plug-in manager.</li>
     </ol>
 
     <!-- ── macOS ────────────────────────────────────────────────────────── -->
     <h2>&#8984; macOS</h2>
     <ol>
-      <li>Download the <strong>macOS VST3</strong> zip.</li>
-      <li>Double-click the zip to extract.</li>
-      <li>Copy the <code>.vst3</code> bundle to:
-        <pre><code>/Library/Audio/Plug-Ins/VST3/</code></pre>
-        <p>(Or for current user only: <code>~/Library/Audio/Plug-Ins/VST3/</code>)</p>
+      <li>Download the <strong>macOS VST3 1.0.0 Full</strong> ZIP from the
+          <a href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">Tentacles Gumroad listing</a>.</li>
+      <li>Verify the ZIP SHA-256 against
+          <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</li>
+      <li>Quit your DAW. If you have an older preview copy in
+          <code>~/Library/Audio/Plug-Ins/VST3/</code>, move only
+          <code>Sunbunny Tentacles.vst3</code> out of every VST3 scan folder.
+          Keep it outside those folders.</li>
+      <li>Open the ZIP, then open <code>tentacles-1.0.0.pkg</code> and follow
+          the macOS Installer prompts. An administrator password may be
+          requested. The installer places the bundle here:
+          <pre><code>/Library/Audio/Plug-Ins/VST3/Sunbunny Tentacles.vst3</code></pre>
       </li>
-      <li>If macOS blocks the file, see
-          <a href="troubleshooting.html#macos-gatekeeper">Gatekeeper troubleshooting</a>.</li>
-      <li>Open your DAW and rescan plugins.</li>
+      <li>Open your DAW and rescan VST3 plug-ins if Tentacles does not appear.</li>
     </ol>
+    <p>The exact 1.0.0 package is Developer ID-signed and Apple-notarized. If
+       macOS reports that it cannot verify the package, stop and see
+       <a href="troubleshooting.html#macos-verification">macOS verification</a>.
+       Do not bypass macOS security checks.</p>
 
     <!-- ── Linux ────────────────────────────────────────────────────────── -->
     <h2>&#128039; Linux</h2>
     <ol>
-      <li>Download the <strong>Linux VST3</strong> zip.</li>
-      <li>Extract:
-        <pre><code>unzip Tentacles_Linux_VST3_*.zip</code></pre>
-      </li>
-      <li>Copy the <code>.vst3</code> folder to one of:
+      <li>Open the Tentacles listing on
+          <a href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">Gumroad</a>
+          and download its separate Linux VST3 ZIP.</li>
+      <li>Verify its SHA-256 against
+          <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>, then extract it.</li>
+      <li>Copy the extracted <code>.vst3</code> bundle to one of:
         <pre><code>~/.vst3/
 # or system-wide:
 /usr/lib/vst3/</code></pre>
       </li>
-      <li>Rescan in your DAW (Bitwig, Reaper, Ardour, etc.).</li>
+      <li>Open your DAW and rescan VST3 plug-ins in its plug-in manager.</li>
     </ol>
 
-    <h2>DAW Rescan Tips</h2>
-    <p>Most DAWs auto-scan the standard VST3 paths on startup. If the plugin
-       doesn&rsquo;t appear:</p>
+    <h2>If Tentacles does not appear</h2>
     <ul>
       <li>Make sure the <code>.vst3</code> file/folder is in the right directory.</li>
-      <li>Trigger a manual rescan from your DAW&rsquo;s plugin manager.</li>
-      <li>Restart the DAW if the rescan doesn&rsquo;t pick it up.</li>
+      <li>Rescan VST3 plug-ins in your DAW&rsquo;s plug-in manager, then restart the DAW.</li>
       <li>Check <a href="troubleshooting.html">Troubleshooting</a> for more help.</li>
     </ul>
+    <p>The macOS 1.0.0 release was tested on Apple Silicon with macOS 26.7.2
+       and REAPER 7.86. Intel playback and other hosts or operating-system
+       versions have not been verified. Windows and Linux host/runtime scope
+       is also unverified in this update.</p>
   </main>
 
   <!-- ════════════════════════════════ FOOTER ════════════════════════════════ -->

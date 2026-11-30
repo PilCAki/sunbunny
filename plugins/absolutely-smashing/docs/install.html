@@ -38,67 +38,75 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Absolutely Smashing</a>
     <h1>Installation Guide</h1>
-    <p>Sunbunny Absolutely Smashing is distributed as a <strong>VST3 plugin</strong>.
-       Download the zip for your platform, extract it, and copy the plugin to
-       the correct folder.</p>
+    <p>Absolutely Smashing is distributed as VST3 in three separate platform ZIPs on
+       <a href="https://sunbunnyplugins.gumroad.com/l/absolutelysmashing">the official Gumroad listing</a>.
+       Choose the file for your operating system. The macOS 1.0.0 download contains a signed,
+       notarized installer package and uses the steps below.</p>
+    <p><a href="../downloads/absolutely-smashing-user-manual-1.0.0.txt" download>Download the macOS 1.0.0 User Manual</a>
+       · <a href="../downloads/SHA256SUMS.txt" download>SHA-256 checksums</a></p>
 
     <!-- ── Windows ──────────────────────────────────────────────────────── -->
     <h2>&oplus; Windows</h2>
     <ol>
-      <li>Download the <strong>Windows VST3</strong> zip from the
-          <a href="../index.html#downloads">Downloads</a> section.</li>
+      <li>On Gumroad, download <code>AbsolutelySmashing-Windows-VST3.zip</code>.</li>
       <li>Extract (right-click &rarr; <em>Extract All&hellip;</em>).</li>
       <li>Copy the <code>.vst3</code> file (or folder) to:
         <pre><code>C:\Program Files\Common Files\VST3\</code></pre>
       </li>
-      <li>Open your DAW and rescan plugins:
-        <ul>
-          <li><strong>Ableton Live:</strong> Options &rarr; Preferences &rarr; Plug-Ins &rarr; Rescan</li>
-          <li><strong>FL Studio:</strong> Options &rarr; Manage Plugins &rarr; Start scan</li>
-          <li><strong>Reaper:</strong> Options &rarr; Preferences &rarr; Plug-ins &rarr; VST &rarr; Re-scan</li>
-          <li><strong>Bitwig:</strong> Settings &rarr; Plug-ins &rarr; Rescan</li>
-        </ul>
-      </li>
+      <li>Open your VST3 host and use its plug-in manager to rescan VST3 plug-ins.</li>
     </ol>
 
     <!-- ── macOS ────────────────────────────────────────────────────────── -->
     <h2>&#8984; macOS</h2>
     <ol>
-      <li>Download the <strong>macOS VST3</strong> zip.</li>
-      <li>Double-click the zip to extract.</li>
-      <li>Copy the <code>.vst3</code> bundle to:
-        <pre><code>/Library/Audio/Plug-Ins/VST3/</code></pre>
-        <p>(Or for current user only: <code>~/Library/Audio/Plug-Ins/VST3/</code>)</p>
-      </li>
-      <li>If macOS blocks the file, see
-          <a href="troubleshooting.html#macos-gatekeeper">Gatekeeper troubleshooting</a>.</li>
-      <li>Open your DAW and rescan plugins.</li>
+      <li>On Gumroad, download <code>absolutely-smashing-1.0.0.zip</code>.</li>
+      <li>Before opening it, calculate its SHA-256 and compare it with the macOS ZIP entry in
+          <a href="../downloads/SHA256SUMS.txt" download>the checksum file</a>. On macOS, run
+          <code>shasum -a 256 absolutely-smashing-1.0.0.zip</code> in the folder containing the ZIP.</li>
+      <li>If a preview copy is installed in <code>~/Library/Audio/Plug-Ins/VST3/</code>, quit your DAW
+          and move only <code>Sunbunny Absolutely Smashing.vst3</code> out of that scan folder. Keep the
+          backup elsewhere so the DAW cannot load two copies.</li>
+      <li>Extract the ZIP, open <code>absolutely-smashing-1.0.0.pkg</code>, and follow the Installer prompts.
+          The system-wide install may ask for an administrator password.</li>
+      <li>The installer places the VST3 at
+          <code>/Library/Audio/Plug-Ins/VST3/Sunbunny Absolutely Smashing.vst3</code>.</li>
+      <li>Open your DAW and rescan VST3 plug-ins. In REAPER, use Options &rarr; Preferences &rarr;
+          Plug-ins &rarr; VST &rarr; Re-scan.</li>
     </ol>
+    <p>The package is Developer ID signed, notarized, and stapled. Runtime testing covered Apple Silicon
+       macOS 26.7.2 in REAPER 7.86, with stereo 48 kHz discovery, playback, rendering, and project reopen.
+       The package reports 4 samples of latency; host compensation was not measured. The Intel slice
+       passed architecture and signature checks, but Intel DAW playback was not tested.</p>
 
     <!-- ── Linux ────────────────────────────────────────────────────────── -->
     <h2>&#128039; Linux</h2>
     <ol>
-      <li>Download the <strong>Linux VST3</strong> zip.</li>
-      <li>Extract:
-        <pre><code>unzip AbsolutelySmashing_Linux_VST3_*.zip</code></pre>
+      <li>On Gumroad, download <code>AbsolutelySmashing-Linux-VST3.zip</code>.</li>
+      <li>Extract the ZIP:
+        <pre><code>unzip AbsolutelySmashing-Linux-VST3.zip</code></pre>
       </li>
       <li>Copy the <code>.vst3</code> folder to one of:
         <pre><code>~/.vst3/
 # or system-wide:
 /usr/lib/vst3/</code></pre>
       </li>
-      <li>Rescan in your DAW (Bitwig, Reaper, Ardour, etc.).</li>
+      <li>Run your DAW's VST3 plug-in scan.</li>
     </ol>
 
-    <h2>DAW Rescan Tips</h2>
-    <p>Most DAWs auto-scan the standard VST3 paths on startup. If the plugin
-       doesn&rsquo;t appear:</p>
+    <h2>Rescan Tips</h2>
+    <p>If the plug-in does not appear after installation:</p>
     <ul>
       <li>Make sure the <code>.vst3</code> file/folder is in the right directory.</li>
       <li>Trigger a manual rescan from your DAW&rsquo;s plugin manager.</li>
       <li>Restart the DAW if the rescan doesn&rsquo;t pick it up.</li>
       <li>Check <a href="troubleshooting.html">Troubleshooting</a> for more help.</li>
     </ul>
+    <h2>Uninstall the macOS package</h2>
+    <p>Quit your DAW. In Finder, open <code>/Library/Audio/Plug-Ins/VST3/</code> and move only
+       <code>Sunbunny Absolutely Smashing.vst3</code> to the Trash. Reopen your DAW and rescan.</p>
+    <p>To remove the package receipt as well, run this optional command in Terminal:</p>
+    <pre><code>sudo pkgutil --forget com.sunbunny.absolutelysmashing.mac</code></pre>
+    <p>This removes the installer receipt only; it does not remove other plug-ins.</p>
   </main>
 
   <!-- ════════════════════════════════ FOOTER ════════════════════════════════ -->

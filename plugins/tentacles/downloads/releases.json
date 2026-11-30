@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "version": "1.0.0",
+    "date": "2026-11-30",
+    "release_page": "https://sunbunnyplugins.gumroad.com/l/tentacles",
+    "assets": {
+      "macos_vst3": "https://sunbunnyplugins.gumroad.com/l/tentacles"
+    },
+    "notes": "macOS Full VST3 1.0.0. The ZIP contains a Developer ID-signed and Apple-notarized installer package. The exact package was tested on Apple Silicon macOS 26.7.2 in REAPER 7.86. An Intel x86_64 slice is included, but Intel runtime and other hosts or macOS versions were not verified. Windows and Linux remain separate Gumroad ZIPs and are not covered by this Mac release check."
+  }
+]

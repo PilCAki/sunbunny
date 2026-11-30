@@ -1,1 +1,11 @@
-# No releases yet.
+# SHA-256 values for the separate Gumroad attachments retrieved on 2026-11-30.
+# Windows and Linux hashes identify those exact seller downloads; prior published
+# archive hashes were unavailable for comparison. Compare by hash if Gumroad
+# changes the local filename during download.
+64ed27c370b2c7b2667bdf145830b23b9834ea97df4ca832653029d1a260bfc8  Tentacles-windows-VST3.zip
+0dd7707b3f93543ae1caa863b2856b6a4176d7b4db48e7b5cefe3718d0da75b4  tentacles-1.0.0.zip
+e9707c39e72b549ccc58a03ffdac095d5240caaf03c01c28e7ffb1e051db0ee3  Tentacles-linux-VST3.zip
+
+# This PKG is inside tentacles-1.0.0.zip; it is not a separate download.
+63ff450b6ebd30602b4a9fcb4630c280a6783ab0906e016d26bd8e13de9d8df7  tentacles-1.0.0.pkg
+e0972aa64227947d7f0a5f311141bc923b61738b2e40fed1b5a4aeef95eee7a4  Tentacles Full User Manual.txt

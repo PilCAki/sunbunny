@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sunbunny Tentacles — Quadruple stereo vibrato with spatio-spectral panning</title>
-  <meta name="description" content="Multi-band modulated vibrato VST3 plugin with a novel X-Y pad for placing tentacles in frequency and stereo space. Pay what you want.">
+  <title>Sunbunny Tentacles — Four-layer stereo vibrato VST3</title>
+  <meta name="description" content="Four-layer stereo vibrato VST3 with per-layer pan, filter, saturation, and drift controls. Separate platform downloads and the Tentacles Full user manual.">
   <link rel="icon" href="../../assets/headshot.png" type="image/png">
   <link rel="stylesheet" href="../../style.css?v=3b3da6b77b98">
   <script>
@@ -41,20 +41,24 @@
     <div class="container hero-inner">
       <div class="hero-text">
         <h1 class="hero-title" id="plugin-name">Sunbunny Tentacles</h1>
-        <p class="hero-tagline" id="plugin-tagline">Quadruple stereo vibrato with spatio-spectral panning — place four modulation layers in 2D audio space.</p>
+        <p class="hero-tagline" id="plugin-tagline">Four band-limited vibrato layers with per-layer pan, filter, saturation, and drift controls.</p>
 
         <div class="hero-buttons" id="download-buttons">
-          <a href="https://sunbunnyplugins.gumroad.com/l/tentacles?layout=profile" class="btn btn-primary" target="_blank" rel="noopener">
-            Get Tentacles on Gumroad
+          <a href="https://sunbunnyplugins.gumroad.com/l/tentacles" class="btn btn-primary" target="_blank" rel="noopener">
+            Download Tentacles on Gumroad
           </a>
           <p class="pwyw-note">Pay what you want &mdash; $0 minimum</p>
         </div>
         
 
         <div class="hero-secondary">
+          <a href="docs/user-manual.html">User manual</a>
+          <span class="dot">&middot;</span>
           <a href="docs/install.html">Installation</a>
           <span class="dot">&middot;</span>
           <a href="docs/troubleshooting.html">Troubleshooting</a>
+          <span class="dot">&middot;</span>
+          <a href="docs/changelog.html">Changelog</a>
           <span class="dot">&middot;</span>
           <a href="https://github.com/PilCAki/sunbunny/discussions" id="link-discussions">Feedback / Requests</a>
           <span class="dot">&middot;</span>
@@ -84,44 +88,41 @@
     <div class="container">
       <h2>What It Does</h2>
       <ul class="feature-list">
-                <li><strong>Interactive X-Y pad</strong> — drag colored dots to place each tentacle in 2D audio space: X = stereo pan, Y = frequency band (80 Hz–12 kHz, log-scaled).</li>
-        <li><strong>4 independent tentacles</strong> — each with its own vibrato rate &amp; depth, band-pass filter, saturation, and stereo pan.</li>
-        <li><strong>Two vibrato algorithms</strong> — classic delay-line vibrato and allpass pitch-shift (Panoramatone-style).</li>
-        <li><strong>Drift / chaos control</strong> — per-tentacle organic modulation of rate, pan, and filter. Subtle sway to beautifully unhinged.</li>
-        <li><strong>Live visual feedback</strong> — dots pulse and glow with the real DSP LFO; ghost trails show drift paths.</li>
-        <li><strong>Mono in → stereo out</strong> — feed it a mono guitar or vocal and get a wide, detailed stereo field.</li>
-        <li><strong>Lightweight</strong> — near-zero CPU on all platforms.</li>
-        <li><strong>VST3 format</strong> — works in every major DAW (Ableton, FL Studio, Reaper, Bitwig, Logic via wrapper, etc.).</li>
-        <li><strong>Windows, macOS, Linux</strong> — all three platforms supported.</li>
-        <li><strong>Pay what you want</strong> — $0 minimum. No sign-up, no activation, no telemetry.</li>
+        <li><strong>Four independent layers</strong> — each has its own vibrato rate and depth, band-pass filter, saturation, pan, and drift controls.</li>
+        <li><strong>X-Y pad</strong> — horizontal position controls pan; vertical position controls filter center frequency from 80 Hz to 12 kHz on a logarithmic scale.</li>
+        <li><strong>Per-layer drift</strong> — drift varies rate, pan, and filter position over time.</li>
+        <li><strong>Delay Line default</strong> — new instances in the macOS 1.0.0 editor start in Delay Line mode. There is no visible algorithm selector; saved host state can retain another value.</li>
+        <li><strong>VST3 downloads</strong> — separate Windows, macOS, and Linux ZIPs are listed on Gumroad. The macOS 1.0.0 download is the Full edition; Lite is separate and is not included.</li>
+        <li><strong>Pay what you want</strong> — $0 minimum.</li>
       </ul>
     </div>
   </section>
 
-  <!-- ═══════════════════════════ SYSTEM REQUIREMENTS ════════════════════════ -->
+  <!-- ═══════════════════════════ VERIFIED SCOPE ════════════════════════════ -->
   <section class="sysreq">
     <div class="container">
-      <h2>System Requirements</h2>
+      <h2>Release and Test Scope</h2>
       <div class="sysreq-grid">
         <div class="sysreq-card">
-          <h3>&oplus; Windows</h3>
+          <h3>&oplus; Windows VST3</h3>
           <ul>
-            <li>Windows 10 or later (64-bit)</li>
-            <li>Any VST3-compatible host</li>
+            <li>Separate Windows VST3 ZIP on Gumroad.</li>
+            <li>Windows version and host compatibility were not verified in the macOS 1.0.0 release check.</li>
           </ul>
         </div>
         <div class="sysreq-card">
-          <h3>&#8984; macOS</h3>
+          <h3>&#8984; macOS VST3 1.0.0</h3>
           <ul>
-            <li>macOS 11 Big Sur or later (Intel &amp; Apple Silicon)</li>
-            <li>Any VST3-compatible host</li>
+            <li>Full edition. The ZIP contains a Developer ID-signed, Apple-notarized installer package.</li>
+            <li>Tested on Apple Silicon, macOS 26.7.2, in REAPER 7.86.</li>
+            <li>An Intel x86_64 slice is included; Intel runtime, other hosts, and other macOS versions were not verified.</li>
           </ul>
         </div>
         <div class="sysreq-card">
-          <h3>&#128039; Linux</h3>
+          <h3>&#128039; Linux VST3</h3>
           <ul>
-            <li>Ubuntu 20.04+ / Fedora 34+ or equivalent (x86_64)</li>
-            <li>Any VST3-compatible host (Bitwig, Reaper, Ardour, etc.)</li>
+            <li>Separate Linux VST3 ZIP on Gumroad.</li>
+            <li>Linux version and host compatibility were not verified in the macOS 1.0.0 release check.</li>
           </ul>
         </div>
       </div>
@@ -132,19 +133,32 @@
   <section class="downloads" id="downloads">
     <div class="container">
       <h2>Downloads</h2>
-      <p>Hosted on Gumroad &mdash; pay what you want ($0 minimum).
-         All platforms included in one download.</p>
+      <p>Hosted on Gumroad &mdash; pay what you want ($0 minimum). Choose the separate ZIP for your platform in the Tentacles download.</p>
 
       <div class="download-cards" id="download-cards">
-                <div class="dl-card dl-card-gumroad">
-          <h3>Get on Gumroad</h3>
-          <p>Windows, macOS &amp; Linux VST3 included.</p>
-          <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/tentacles?layout=profile" target="_blank" rel="noopener">Get Tentacles</a>
-          <p class="pwyw-note">Pay what you want &mdash; $0 minimum. Pay more if you’d like to support development.</p>
+        <div class="dl-card">
+          <h3>&oplus; Windows VST3</h3>
+          <p>Separate Windows ZIP attachment. Its SHA-256 is listed below.</p>
+          <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">Choose Windows ZIP on Gumroad</a>
+        </div>
+        <div class="dl-card">
+          <h3>&#8984; macOS VST3 1.0.0</h3>
+          <p>Full edition. ZIP contains the signed and notarized installer package. Apple Silicon test scope: macOS 26.7.2 with REAPER 7.86.</p>
+          <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">Choose macOS ZIP on Gumroad</a>
+        </div>
+        <div class="dl-card">
+          <h3>&#128039; Linux VST3</h3>
+          <p>Separate Linux ZIP attachment. Its SHA-256 is listed below.</p>
+          <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/tentacles" target="_blank" rel="noopener">Choose Linux ZIP on Gumroad</a>
         </div>
       </div>
 
-      
+      <div class="checksum-block">
+        <h3>User manual and checksums</h3>
+        <p><a href="docs/user-manual.html">Read the Tentacles Full user manual online</a> or <a href="downloads/Tentacles%20Full%20User%20Manual.txt" download>download the plain-text manual</a>.</p>
+        <p>Compare the ZIP and installer SHA-256 values with <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>. The listed Windows and Linux values identify the exact Gumroad files retrieved on November 30, 2026; their older published digests were unavailable for comparison.</p>
+        <p class="pwyw-note">Pay what you want &mdash; $0 minimum.</p>
+      </div>
     </div>
   </section>
 
@@ -185,9 +199,7 @@
       owner:        "PilCAki",
       repo:         "sunbunny",
       downloadType: "gumroad",
-      gumroadUrl:   "https://sunbunnyplugins.gumroad.com/l/tentacles?layout=profile",
-      releasesUrl:  "https://api.github.com/repos/PilCAki/sunbunny/releases",
-      releasesPage: "https://github.com/PilCAki/sunbunny/releases",
+      gumroadUrl:   "https://sunbunnyplugins.gumroad.com/l/tentacles",
       discussions:  "https://github.com/PilCAki/sunbunny/discussions",
       issuesUrl:    "https://github.com/PilCAki/sunbunny/issues"
     };

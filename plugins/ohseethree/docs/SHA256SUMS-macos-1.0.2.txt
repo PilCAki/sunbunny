@@ -1,0 +1,4 @@
+6c801dd2b5e93357a8d93af2cc0f10546aedb656d9d71e260746f83595a9c095  Sunbunny-Oh-See-Threee-Full-Mac-1.0.2.zip
+3e9da6ef7ff11054b601f8d4b0733371e43363fbc08286eefdcec8bf264af878  Sunbunny-Oh-See-Threee-Full-Mac-1.0.2.pkg
+e9ed9c70da27ff721c645f147ff2ea6a00a881cd049d5f2cb58cbe07160231a1  Sunbunny-Oh-See-Threee-Lite-Mac-1.0.2.zip
+a00258ef4aed0f160b2edf0d78fa2fb158611b95eae81f3d20cb5fe41bb58945  Sunbunny-Oh-See-Threee-Lite-Mac-1.0.2.pkg

@@ -38,10 +38,16 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Absolutely Smashing</a>
     <h1>Changelog</h1>
-    <p>All releases are listed below, newest first.</p>
+    <p>Current downloads are three separate platform ZIPs on Gumroad. The November 2026 signed macOS package is documented here; the Windows and Linux archives were retained unchanged.</p>
 
     <div id="changelog-entries">
-      <p>No releases yet.</p>
+      <h2>macOS VST3 1.0.0 · 2026-11-30</h2>
+      <ul>
+        <li>Replaced the older Mac download with a Developer ID signed, notarized, and stapled installer package inside <code>absolutely-smashing-1.0.0.zip</code>.</li>
+        <li>Recorded the package's 4-sample latency and documented Rail density near the recent peak after Auto-Gain plus 3-second short-term LUFS metering.</li>
+        <li>Tested the exact package on Apple Silicon macOS 26.7.2 in REAPER 7.86. Intel architecture and signature checks passed; Intel DAW playback was not tested.</li>
+        <li>Added a downloadable <a href="../downloads/absolutely-smashing-user-manual-1.0.0.txt" download>user manual</a> and <a href="../downloads/SHA256SUMS.txt" download>SHA-256 checksums</a>.</li>
+      </ul>
     </div>
   </main>
 
@@ -76,6 +82,7 @@
       name:         "Sunbunny Absolutely Smashing",
       slug:         "absolutely-smashing",
       latestVersion: "",
+      downloadType: "gumroad",
       owner:        "PilCAki",
       repo:         "sunbunny",
       releasesUrl:  "https://api.github.com/repos/PilCAki/sunbunny/releases",
