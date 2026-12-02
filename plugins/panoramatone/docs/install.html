@@ -38,23 +38,18 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Panoramatone</a>
     <h1>Installation Guide</h1>
-    <p>Panoramatone is a <strong>VST3 audio effect</strong>. Current downloads are on the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad product page</a>. The macOS 1.0.0 package is a signed and notarized installer. Windows and Linux downloads retain the legacy package label v0.2.0-dev-6; their VST3 metadata reports plug-in version 1.0.0.</p>
+    <p>Panoramatone is a <strong>VST3 audio effect</strong>. Current downloads are on the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad product page</a>. The macOS 1.0.0 package is a signed and notarized installer. The Linux download uses the package label v0.2.0-dev-6 and reports plug-in version 1.0.0.</p>
     <p><a href="panoramatone-user-manual.txt">Read the macOS 1.0.0 user manual (.txt)</a>.</p>
 
     <!-- ── Windows ──────────────────────────────────────────────────────── -->
-    <h2>&oplus; Windows</h2>
+    <h2>&oplus; Windows x64 VST3 1.0.0</h2>
     <ol>
-      <li>Open the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Gumroad product page</a> and download the Windows VST3 ZIP labeled <strong>v0.2.0-dev-6</strong>.</li>
-      <li>Extract (right-click &rarr; <em>Extract All&hellip;</em>).</li>
-      <li>Copy the <code>.vst3</code> file (or folder) to:
-        <pre><code>C:\Program Files\Common Files\VST3\</code></pre>
-      </li>
-      <li>Open your DAW and rescan plugins:
-        <ul>
-          <li>Use your host&rsquo;s plug-in manager to rescan VST3 plug-ins.</li>
-        </ul>
-      </li>
+      <li>Close your DAW. On the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Gumroad product page</a>, choose <strong>Windows Setup</strong> and extract the ZIP.</li>
+      <li>Run Setup and check that Windows identifies <strong>Phillip Adkins</strong> as publisher. Setup uses the shared VST3 folder for a new installation. It can reuse a sole copy under <code>VST3\Echo Park Audio</code>.</li>
+      <li>Reopen your DAW and rescan VST3 plug-ins.</li>
     </ol>
+    <p>If Setup reports that two copies are installed, it stops before making changes. See <a href="troubleshooting.html">troubleshooting</a> before moving either copy.</p>
+    <p>For a fresh manual installation, check both the shared VST3 folder and its Echo Park Audio subfolder for an existing Panoramatone bundle. Move any older manually copied bundle to a backup folder outside the DAW's scan paths before copying the new bundle. Use Setup to update an existing Setup installation. Choose <strong>Windows Manual Copy</strong>, extract the ZIP, and copy the entire <code>Sunbunny Panoramatone.vst3</code> folder to <code>C:\Program Files\Common Files\VST3\</code>. Setup installs the signed VST3 and Windows manual. The Manual Copy ZIP contains those files directly. Remove a Setup installation from Windows <strong>Installed apps</strong>.</p>
 
     <!-- ── macOS ────────────────────────────────────────────────────────── -->
     <h2>&#8984; macOS</h2>

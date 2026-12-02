@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "version": "1.0.0",
+    "date": "2026-12-01",
+    "release_page": "https://sunbunnyplugins.gumroad.com/l/absolutelysmashing",
+    "assets": {
+      "windows_vst3": "https://sunbunnyplugins.gumroad.com/l/absolutelysmashing"
+    },
+    "notes": "Windows x64 VST3 1.0.0. Choose the signed Setup EXE or the Manual Copy download. Setup installs the signed VST3 and Windows manual. The Manual Copy ZIP contains those files directly."
+  }
+]

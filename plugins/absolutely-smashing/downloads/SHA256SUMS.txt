@@ -1,6 +1,12 @@
-# SHA-256 checksums for the current Gumroad archives, the PKG inside the Mac ZIP, and the downloadable manual.
+# Current Windows x64 versions verified from Gumroad on 2026-12-01.
+567d80195af1ca0b56b5d635aada976d27543dfcdc773aa2b8b43a1c8f7e7c23  Sunbunny-Absolutely-Smashing-1.0.0-Windows-x64-Setup.zip
+15f67531ce7cf59ee2ae9900713b80427877e199c71daaac18e8ea1dcca4f60d  Sunbunny-Absolutely-Smashing-1.0.0-Windows-x64-Manual-Copy.zip
+
+# macOS and Linux archives, the PKG inside the Mac ZIP, and the downloadable manual.
 a70d5722738a0ef4662fa7ac3b92a8c65bfc1fabf8f63aa76a042ae7b628ea23  absolutely-smashing-1.0.0.zip
 a0b41085214ce1cae437927f3d3a982f0ae2b5267f31911d839a645de9585536  absolutely-smashing-1.0.0.pkg
-c6049e6cc5f29b3a1fcf875f7f2fc15f29015cac3bb70386972386426c92e63e  AbsolutelySmashing-Windows-VST3.zip
 64ff8b892b9f5110776ae83cdb9f27284e480cc1f594c7d1ba75f882b89b40c9  AbsolutelySmashing-Linux-VST3.zip
 121b21ab5f93a6bae4b0881d78f7eec2353b1c9a9e8906c663222b64651757af  absolutely-smashing-user-manual-1.0.0.txt
+
+# Legacy Windows archive.
+c6049e6cc5f29b3a1fcf875f7f2fc15f29015cac3bb70386972386426c92e63e  AbsolutelySmashing-Windows-VST3.zip

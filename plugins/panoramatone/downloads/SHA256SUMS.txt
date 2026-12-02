@@ -1,3 +1,10 @@
+# Current Windows x64 versions verified from Gumroad on 2026-12-01.
+417a0a2e891dc67e2f5a95e934d3810f03db325d4ac177a92926190b62a98f7c  Sunbunny-Panoramatone-1.0.0-Windows-x64-Setup.zip
+517d89bda25fc4a448bf36c45d16014e47f43f826cbc8e7bcc4a3744d223b869  Sunbunny-Panoramatone-1.0.0-Windows-x64-Manual-Copy.zip
+
+# macOS and Linux archives.
 e5f26becadce185a0b155df305dc34e6b4eba82d7a5dafc12c4bcc3c08a5a465  Panoramatone_Linux_VST3_v0.2.0-dev-6.zip
-da6dcceeeed3caadd9414dc39b9b19e15a464b8e190c8a5f0ad4106bdd38fe05  Panoramatone_Windows_VST3_v0.2.0-dev-6.zip
 b4698af5d2213d65be941a358907dd6f3c8d678f1e9bf6a2704b9be05e077c1d  panoramatone-1.0.0.zip
+
+# Legacy Windows archive.
+da6dcceeeed3caadd9414dc39b9b19e15a464b8e190c8a5f0ad4106bdd38fe05  Panoramatone_Windows_VST3_v0.2.0-dev-6.zip

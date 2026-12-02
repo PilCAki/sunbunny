@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "version": "1.0.0",
+    "date": "2026-12-01",
+    "release_page": "https://sunbunnyplugins.gumroad.com/l/panoramatone",
+    "assets": {
+      "windows_vst3": "https://sunbunnyplugins.gumroad.com/l/panoramatone"
+    },
+    "notes": "Windows x64 VST3 1.0.0 with the Amp Twill editor. The Setup EXE is signed. Setup installs the signed VST3 and Windows manual. The Manual Copy ZIP contains those files directly."
+  }
+]

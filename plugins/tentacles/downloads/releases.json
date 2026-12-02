@@ -1,6 +1,15 @@
 [
   {
     "version": "1.0.0",
+    "date": "2026-12-01",
+    "release_page": "https://sunbunnyplugins.gumroad.com/l/tentacles",
+    "assets": {
+      "windows_vst3": "https://sunbunnyplugins.gumroad.com/l/tentacles"
+    },
+    "notes": "Windows x64 VST3 1.0.0 Full. Choose a signed Setup EXE or Manual Copy. Setup installs the signed VST3 and Windows manual. The Manual Copy ZIP contains those files directly. GitHub Actions verified install, reinstall, upgrades from previous Windows packages, and uninstall on Windows Server 2022 x64. REAPER 7.86 passed headless audio rendering and project recall on that runner."
+  },
+  {
+    "version": "1.0.0",
     "date": "2026-11-30",
     "release_page": "https://sunbunnyplugins.gumroad.com/l/tentacles",
     "assets": {

@@ -45,7 +45,7 @@
 
         <div class="hero-buttons" id="download-buttons">
           <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" class="btn btn-primary" id="dl-windows">
-            <span class="btn-icon">&oplus;</span> Windows VST3 &middot; v0.2.0-dev-6
+            <span class="btn-icon">&oplus;</span> Windows x64 VST3 &middot; 1.0.0
           </a>
           <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" class="btn btn-primary" id="dl-macos">
             <span class="btn-icon">&#8984;</span> macOS VST3 &middot; 1.0.0
@@ -54,7 +54,7 @@
             <span class="btn-icon">&#128039;</span> Linux VST3 &middot; v0.2.0-dev-6
           </a>
         </div>
-        <p class="hero-version" id="hero-version">macOS 1.0.0 &middot; Windows/Linux v0.2.0-dev-6</p>
+        <p class="hero-version" id="hero-version">macOS and Windows 1.0.0 &middot; Linux v0.2.0-dev-6</p>
 
         <div class="hero-secondary">
           <a href="docs/changelog.html">Release notes</a>
@@ -96,7 +96,7 @@
                 <li><strong>True stereo vibrato</strong> — smooth pitch modulation with adjustable depth and rate.</li>
         <li><strong>Warm analog character</strong> — subtle saturation and rich analog-style pitch shifting.</li>
         <li><strong>VST3 effect</strong> — stereo pitch vibrato for audio tracks and buses.</li>
-        <li><strong>Platform packages</strong> — macOS 1.0.0; Windows and Linux downloads retain the v0.2.0-dev-6 package label.</li>
+        <li><strong>Platform packages</strong> — macOS and Windows 1.0.0. Linux carries the v0.2.0-dev-6 package label.</li>
         <li><strong>Free</strong> — the download page is on Gumroad.</li>
       </ul>
     </div>
@@ -108,10 +108,10 @@
       <h2>System Requirements</h2>
       <div class="sysreq-grid">
         <div class="sysreq-card">
-          <h3>&oplus; Windows</h3>
+          <h3>&oplus; Windows x64</h3>
           <ul>
-            <li>Windows VST3 package labeled v0.2.0-dev-6</li>
-            <li>The package reports plug-in version 1.0.0; broader host and OS compatibility is not verified here.</li>
+            <li>64-bit Windows host with VST3 audio effect support.</li>
+            <li>Version 1.0.0 is available as a signed Setup or a Manual Copy download.</li>
           </ul>
         </div>
         <div class="sysreq-card">
@@ -145,8 +145,8 @@
           <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Open Gumroad download</a>
         </div>
         <div class="dl-card">
-          <h3>&oplus; Windows VST3 &middot; v0.2.0-dev-6</h3>
-          <p>Legacy non-Mac package label. The VST3 reports plug-in version 1.0.0.</p>
+          <h3>&oplus; Windows x64 VST3 &middot; 1.0.0</h3>
+          <p>Choose signed Setup or Manual Copy on Gumroad. Setup installs the Windows manual. The Manual Copy ZIP contains it directly.</p>
           <a class="dl-btn" href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">Open Gumroad download</a>
         </div>
         <div class="dl-card">
@@ -167,7 +167,7 @@ shasum -a 256 panoramatone-1.0.0.zip
 sha256sum Panoramatone_Linux_VST3_v0.2.0-dev-6.zip
 
 # Windows (PowerShell)
-Get-FileHash .\Panoramatone_Windows_VST3_v0.2.0-dev-6.zip -Algorithm SHA256</code></pre>
+Get-FileHash .\*Windows*x64*.zip -Algorithm SHA256</code></pre>
       </div>
     </div>
   </section>
@@ -176,7 +176,7 @@ Get-FileHash .\Panoramatone_Windows_VST3_v0.2.0-dev-6.zip -Algorithm SHA256</cod
     <section class="trust">
     <div class="container">
       <h2>Package &amp; Safety</h2>
-      <p>The macOS 1.0.0 package is signed with Developer ID and notarized by Apple. Open its PKG in macOS Installer normally. The Windows and Linux downloads are separate legacy ZIP packages.</p>
+      <p>The macOS 1.0.0 package is signed with Developer ID and notarized by Apple. Windows Setup is signed by Phillip Adkins. See the <a href="docs/install.html">installation guide</a> for each platform.</p>
       <div class="trust-grid">
         <div class="trust-card">
           <h3>&#8984; macOS Installer</h3>

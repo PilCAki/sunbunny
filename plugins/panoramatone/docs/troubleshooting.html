@@ -38,7 +38,7 @@
   <main class="doc-page">
     <a href="../index.html" class="back-link">&larr; Back to Panoramatone</a>
     <h1>Troubleshooting</h1>
-    <p>Current downloads are on the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad product page</a>. The current macOS package is version 1.0.0; Windows and Linux ZIPs retain the v0.2.0-dev-6 package label.</p>
+    <p>Current downloads are on the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad product page</a>. The macOS and Windows packages are version 1.0.0. The Linux download uses the v0.2.0-dev-6 package label.</p>
     <p><a href="panoramatone-user-manual.txt">Read the macOS 1.0.0 user manual (.txt)</a>.</p>
 
     <!-- ── Plugin not showing ───────────────────────────────────────────── -->
@@ -62,6 +62,9 @@
     <p>The current macOS 1.0.0 package is signed with Developer ID and notarized by Apple. Download a fresh <code>panoramatone-1.0.0.zip</code> from the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad page</a>, then compare its SHA-256 value with <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
     <p>Open the PKG in macOS Installer normally. If the warning persists, stop and contact support with the exact message. Do not remove quarantine or force-open the installer.</p>
 
+    <h2 id="windows-duplicate">Windows Setup found two copies</h2>
+    <p>Close your DAW. Check the shared VST3 folder and its <code>Echo Park Audio</code> subfolder. If both contain Panoramatone, Setup stops before making changes. Back up both copies outside the scan path, then keep the copy and location your projects use. Run Setup again with one copy in the scan path, rescan, and reopen a saved project before removing the backups.</p>
+
     <h2 id="checksum-mismatch">Checksum does not match</h2>
     <p>Download the package again from the <a href="https://sunbunnyplugins.gumroad.com/l/panoramatone" rel="noopener">official Gumroad page</a> and compare the ZIP with <a href="../downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
     <p>On macOS, run:</p>
@@ -69,13 +72,13 @@
     <p>On Linux, run:</p>
     <pre><code>sha256sum Panoramatone_Linux_VST3_v0.2.0-dev-6.zip</code></pre>
     <p>On Windows PowerShell, run:</p>
-    <pre><code>Get-FileHash .\Panoramatone_Windows_VST3_v0.2.0-dev-6.zip -Algorithm SHA256</code></pre>
+    <pre><code>Get-FileHash .\*Windows*x64*.zip -Algorithm SHA256</code></pre>
 
     <!-- ── Audio issues ─────────────────────────────────────────────────── -->
     <h2>Audio glitches / high CPU</h2>
     <ul>
       <li>Increase your DAW&rsquo;s audio buffer size (try 512 or 1024 samples).</li>
-      <li>Check the package label: macOS 1.0.0; Windows/Linux v0.2.0-dev-6.</li>
+      <li>Check the package label. macOS and Windows are 1.0.0. Linux uses v0.2.0-dev-6.</li>
       <li>If the issue persists, please
           <a href="https://github.com/PilCAki/sunbunny/issues">open a bug report</a>
           with your OS, DAW, buffer size, and sample rate.</li>

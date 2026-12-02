@@ -1,0 +1,5 @@
+# Current Windows x64 versions verified from Gumroad on 2026-12-01.
+7ce7eea22177019ad8435be5b91e46fb054ea1a52a1e88e1a2495e508bebf554  Sunbunny-Oh-See-Threee-Full-1.0.0-Windows-x64-2026-12-01-Setup.zip
+f13dbfc2873d32740d570b86cda887c0b04bea9f4fc7a9a1c8386c8095f96e7a  Sunbunny-Oh-See-Threee-Full-1.0.0-Windows-x64-2026-12-01-Manual-Copy.zip
+d0a2db0e045804ddd32382823d6fd6352a9bb560a3221acb71444e62d8b34c40  Sunbunny-Oh-See-Threee-Lite-1.0.0-Windows-x64-2026-12-01-Setup.zip
+63fbfea3655858e92f037e9c9a7d5bb9eaa08fc24cda515855edb5fcf1c0fe67  Sunbunny-Oh-See-Threee-Lite-1.0.0-Windows-x64-2026-12-01-Manual-Copy.zip
