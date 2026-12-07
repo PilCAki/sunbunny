@@ -70,11 +70,17 @@ a:focus-visible, video:focus-visible { outline: 3px solid var(--amber); outline-
 .quote .bg { filter: grayscale(1) contrast(1.25) brightness(.5); transform: scale(1.15); }
 .quote.warm .bg { filter: saturate(1.1) contrast(1.1) brightness(.38); }
 .quote.sun .bg { filter: saturate(1.05) contrast(1.05) brightness(.62); object-position: 60% 40%; }
-.quote.sun { place-content: center start; text-align: left; } .quote.sun blockquote, .quote.sun figcaption { max-width: min(46vw, 15ch); margin-inline: 0; } .quote.sun blockquote { font-size: clamp(2.4rem, 5.2vw, 5rem); } .quote.sun figcaption { max-width: 44vw; }
-@media (max-width: 700px) { .quote.sun { place-content: end center; text-align: center; } .quote.sun blockquote { max-width: 12ch; margin-inline: auto; } .quote.sun figcaption { max-width: none; } .quote.sun .bg { object-position: 75% 30%; } }
+.quote.sun { place-content: center start; text-align: left; }
+.quote.sun::before { content: ""; position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, rgb(23 15 11 / .9), rgb(23 15 11 / .68) 60%, transparent); }
+@media (max-width: 700px) {
+  .quote.sun { place-content: end center; text-align: center; }
+  .quote.sun .bg { object-position: 75% 30%; }
+  .quote.sun::before { background: rgb(23 15 11 / .7); }
+}
 .quote blockquote, .quote figcaption { text-shadow: 0 2px 20px rgb(0 0 0 / .6); }
 .quote blockquote { font: clamp(1.7rem, 3.6vw, 3rem)/1.15 var(--display); letter-spacing: -.015em; max-width: 26ch; margin-inline: auto; text-wrap: balance; }
-.quote.big blockquote { font-size: clamp(2.6rem, 8vw, 6.5rem); line-height: 1; }
+.quote.sun blockquote { font: inherit; font-size: clamp(1rem, 1.7vw, 1.3rem); max-width: min(35rem, 100%); margin-inline: 0; }
+.quote-lead { font: clamp(2.25rem, 5.2vw, 5rem)/1.02 var(--display); text-wrap: balance; margin-bottom: 1rem; }
 .quote figcaption { margin-top: 1.75rem; color: var(--dim); font-weight: 500; letter-spacing: .02em; }
 @supports (animation-timeline: view()) {
   .quote .bg, .band .bg { animation: drift linear both; animation-timeline: view(); }
@@ -87,6 +93,9 @@ a:focus-visible, video:focus-visible { outline: 3px solid var(--amber); outline-
 .feature-art img { width: 100%; aspect-ratio: 1; object-fit: cover; box-shadow: 0 30px 60px -20px rgb(0 0 0 / .7); }
 .feature h2 { font-size: clamp(2.2rem, 4.5vw, 3.8rem); }
 .feature-copy > p:not(.year) { margin-top: 1.25rem; max-width: 34rem; font-size: 1.15rem; color: var(--dim); }
+.album-quote { margin-top: 1.5rem; max-width: 34rem; }
+.album-quote blockquote { font: clamp(1.25rem, 2vw, 1.65rem)/1.2 var(--display); }
+.album-quote figcaption { margin-top: .4rem; color: var(--dim); font-size: .95rem; }
 .year { font: 1.25rem var(--display); color: var(--amber); margin-bottom: .6rem; }
 
 /* video */
